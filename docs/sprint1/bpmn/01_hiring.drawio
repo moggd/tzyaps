@@ -37,10 +37,16 @@
         <mxCell id="cv" value="Резюме" parent="candidate" vertex="1" style="shape=note;size=12;fillColor=#fff7df;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
           <mxGeometry x="415" y="27" width="140" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="offer-in" value="✉" parent="candidate" vertex="1" style="ellipse;aspect=fixed;strokeWidth=2;fillColor=#f6ecff;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
+        <mxCell id="cend-application" value="" parent="candidate" vertex="1" style="ellipse;aspect=fixed;strokeWidth=3;fillColor=#e9f9f0;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
+          <mxGeometry x="584" y="85" width="38" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="cend-application-label" value="Резюме подано" parent="candidate" vertex="1" style="text;strokeColor=none;whiteSpace=wrap;align=center;fontSize=12;">
+          <mxGeometry x="516" y="125" width="174" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="offer-in" value="✉" parent="candidate" vertex="1" style="ellipse;aspect=fixed;fillColor=#f6ecff;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
           <mxGeometry x="791" y="85" width="38" height="38" as="geometry" />
         </mxCell>
-        <mxCell id="offer-in-label" value="Офер" parent="candidate" vertex="1" style="text;strokeColor=none;whiteSpace=wrap;align=center;fontSize=12;">
+        <mxCell id="offer-in-label" value="Офер отримано" parent="candidate" vertex="1" style="text;strokeColor=none;whiteSpace=wrap;align=center;fontSize=12;">
           <mxGeometry x="723" y="125" width="174" height="34" as="geometry" />
         </mxCell>
         <mxCell id="reply" value="×" parent="candidate" vertex="1" style="rhombus;fillColor=#fff7df;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
@@ -165,10 +171,10 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="edge-2" value="" parent="1" source="apply" target="offer-in" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;">
+        <mxCell id="edge-2" value="" parent="1" source="apply" target="cend-application" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="614.5" y="180.0" />
+              <mxPoint x="511.0" y="180.0" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -188,6 +194,7 @@
         </mxCell>
         <mxCell id="edge-5" value="Ні" parent="1" source="reply" target="refuse" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0;entryY=0.5;endArrow=block;endFill=1;">
           <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" x="12" y="15" />
             <Array as="points">
               <mxPoint x="930" y="230.5" />
             </Array>
@@ -238,6 +245,7 @@
         </mxCell>
         <mxCell id="edge-12" value="Ні" parent="1" source="available" target="nohire" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;">
           <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" x="31" y="7" />
             <Array as="points">
               <mxPoint x="624.0" y="603.25" />
             </Array>
