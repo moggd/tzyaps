@@ -1,6 +1,6 @@
 # Перевірка індивідуальних JUnit-внесків
 
-28.11.2026 · Чотири класи передані Марком від учасників. Codex відтворив їх у тимчасових копіях, зберігши код тверджень та імена методів. У двох копіях використані одні й ті самі файли та оригінальні Java-модулі з архівів С4 і С5. Код учасників очікує окремих персональних комітів.
+29.11.2026 · Чотири PR об’єднано в `codex/sprints-3-5-audit` методом merge commit. У кожному PR — один файл і один коміт із підтвердженим GitHub-акаунтом учасника. Підсумковий JUnit-прогін виконано з редакції після всіх чотирьох злиттів.
 
 | Автор і клас | Перевірені правила SRS П3 §5 | v1 | v2 | Рецензенти за відповідями |
 |---|---|---|---|---|
@@ -11,15 +11,22 @@
 
 Усі 12 перевірок скомпілювалися та виконалися на кожній версії. Виправлень у класах за результатами перевірки не потрібно. Відхилення v1 відповідають двом уже зареєстрованим дефектам. Поріг BL-50, доданий у SRS 1.1, не змінює результат для 42,42 грн.
 
-## Після злиття власних комітів
+## Реєстр злитих PR
 
-Звірити SHA-256 чотирьох файлів, хеші й авторів комітів. Повторити на обох оригінальних модулях `mvn clean test` і порівняти всі 95 ключів та результати з інтеграційною перевіркою. Якщо учасник змінив файл, спершу переглянути різницю, потім оновити докази, метрики й позначку рецензента.
+| PR і автор | Особиста гілка | Коміт автора | Merge commit |
+|---|---|---|---|
+| [#4](https://github.com/moggd/tzyaps/pull/4) · Raman-2313 | `contribution/roman-payroll` | [`237e898077e0aee68fa7cb0abe7e7d78eb746640`](https://github.com/moggd/tzyaps/commit/237e898077e0aee68fa7cb0abe7e7d78eb746640) | [`8fa2c45ac4a4df7206c228661cee43d0ce080206`](https://github.com/moggd/tzyaps/commit/8fa2c45ac4a4df7206c228661cee43d0ce080206) |
+| [#5](https://github.com/moggd/tzyaps/pull/5) · Artem-Darnopykh | `contribution/artem-employee-fields` | [`84b907783ea0ec74d6fabb90d1d0b2171e8325c6`](https://github.com/moggd/tzyaps/commit/84b907783ea0ec74d6fabb90d1d0b2171e8325c6) | [`219b3ebd9106bfbe15f3fda98a8ad7d7f3f34065`](https://github.com/moggd/tzyaps/commit/219b3ebd9106bfbe15f3fda98a8ad7d7f3f34065) |
+| [#6](https://github.com/moggd/tzyaps/pull/6) · Jonahamore | `contribution/anton-employee-errors` | [`e7e147f3834dbb9de07604e2dcdf6d586a751b3e`](https://github.com/moggd/tzyaps/commit/e7e147f3834dbb9de07604e2dcdf6d586a751b3e) | [`9d2df86a2bccfef72d20a6b31e87fdec0e4d588c`](https://github.com/moggd/tzyaps/commit/9d2df86a2bccfef72d20a6b31e87fdec0e4d588c) |
+| [#7](https://github.com/moggd/tzyaps/pull/7) · moggd | `contribution/marko-leave` | [`56bde8337f71af7f8607dbff52f7da33779ba2ef`](https://github.com/moggd/tzyaps/commit/56bde8337f71af7f8607dbff52f7da33779ba2ef) | [`c5d12fc08233e9c6a56df676eb11eaab3c1914fa`](https://github.com/moggd/tzyaps/commit/c5d12fc08233e9c6a56df676eb11eaab3c1914fa) |
 
-[Перевірка Surefire](../surefire-summary.md) · [Точні відповіді рецензентів за змістом](review-confirmations.md)
+У PR #4–#6 вилучено лише порожній рядок перед фінальною дужкою та завершальний перенос рядка. #7 збігається побайтово. Перевірено точне порівняння байтів після цієї однозначної нормалізації, однаковість Java-коду й відсутність інших змін. Обидва батьківські SHA кожного merge-коміту перевірено. Після злиття повторено всі 95 викликів на обох оригінальних модулях. Ключі, стани й повідомлення тверджень повністю збіглися з тимчасовою інтеграцією.
 
-## Контрольні суми перевірених файлів (SHA-256)
+| Файл | SHA-256 завантаженого файлу | SHA-256 раніше перевіреного файлу |
+|---|---|---|
+| `PayrollContributionTest.java` | `c5ca2c31504ffe945d5b044b8ad7810665b5941f715f58ca2ea9cc49491f4593` | `6624e531d8ed46613f93316af0cd7a2cfbd63c3c55e5369633cd3c0ff6d0584c` |
+| `EmployeeFieldsContributionTest.java` | `f6a503028a4a79bd75cfebcce29a544b6e25927d79f95ba337c1d579a56915d3` | `e40cace289fa069947b839c0aa85db6b779d98de099e2880ab734fd21f301e1f` |
+| `EmployeeErrorsContributionTest.java` | `5b29896d8e6c6a197486b63176df8fb73aa5d98182c3417b240fd3f959b46cd4` | `79ad76226af7009527da95eeea04dffef30360f6c04b7830137f4a2b99c60dcc` |
+| `LeaveAccrualContributionTest.java` | `21ce2574e9fe7a7340255049261d48ce4679ac43e13ba0bbfcecba86e790ba76` | `21ce2574e9fe7a7340255049261d48ce4679ac43e13ba0bbfcecba86e790ba76` |
 
-- `EmployeeErrorsContributionTest.java` — `79ad76226af7009527da95eeea04dffef30360f6c04b7830137f4a2b99c60dcc`
-- `EmployeeFieldsContributionTest.java` — `e40cace289fa069947b839c0aa85db6b779d98de099e2880ab734fd21f301e1f`
-- `LeaveAccrualContributionTest.java` — `21ce2574e9fe7a7340255049261d48ce4679ac43e13ba0bbfcecba86e790ba76`
-- `PayrollContributionTest.java` — `6624e531d8ed46613f93316af0cd7a2cfbd63c3c55e5369633cd3c0ff6d0584c`
+[Підсумкові звіти Surefire](../surefire-summary.md) · [Журнал рецензій](review-confirmations.md) · [Робочі місця](workstation-evidence.md)
