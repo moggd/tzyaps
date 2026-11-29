@@ -3,7 +3,7 @@
 Репозиторій П3 «Персонал+», ФБ-46. [Трекер дефектів](https://github.com/moggd/tzyaps/issues).
 
 - [Спринт 1. Продукт, беклог і процеси](docs/sprint1/product.md)
-- [Спринт 2. Вимоги та стратегія](docs/sprint2/SRS-1.1.md)
+- [Спринт 2. Вимоги та стратегія](docs/sprint2/SRS-1.1.md) · [Реєстр вимог](docs/sprint2/requirements-defects.xlsx)
 - [Спринт 3. Кейси, прогони і дефекти](docs/sprint3/README.md)
 - [Спринт 4. Автоматизовані перевірки](docs/sprint4/README.md)
 - [Спринт 5. Регресія та готовність](docs/sprint5/README.md)
