@@ -1,116 +1,395 @@
 <mxfile host="app.diagrams.net">
-  <diagram name="Сторінка-1" id="g1atlr9FTBvUJuzy271N">
-    <mxGraphModel dx="1431" dy="743" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1654" math="0" shadow="0">
+  <diagram name="Найм працівника">
+    <mxGraphModel page="1" pageScale="1" pageWidth="1960" pageHeight="884" grid="1">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="cand_pool" parent="1" style="html=1;whiteSpace=wrap;strokeWidth=1;verticalAlign=top;fillColor=light-dark(#ffffde,#1f2020);strokeColor=light-dark(#aaaa33,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" value="Кандидат" vertex="1">
-          <mxGeometry height="240" width="240" x="20" y="250" as="geometry" />
+        <mxCell id="title" value="Найм працівника" parent="1" vertex="1" style="text;strokeColor=none;align=left;fontSize=23;fontStyle=1;">
+          <mxGeometry x="24" y="8" width="1912" height="36" as="geometry" />
         </mxCell>
-        <mxCell id="apply" parent="cand_pool" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" value="Подати резюме" vertex="1">
-          <mxGeometry height="54" width="170" x="35" y="50" as="geometry" />
+        <mxCell id="legend" value="BPMN 2.0 · Послідовність / повідомлення / асоціація" parent="1" vertex="1" style="text;strokeColor=none;align=left;fontSize=12;">
+          <mxGeometry x="24" y="42" width="1912" height="22" as="geometry" />
         </mxCell>
-        <mxCell id="resume_doc" parent="cand_pool" style="shape=note;whiteSpace=wrap;html=1;size=14;verticalAlign=bottom;fillColor=light-dark(#ffffff,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=14;" value="Резюме" vertex="1">
-          <mxGeometry height="80" width="70" x="85" y="145" as="geometry" />
+        <mxCell id="candidate" value="Кандидат" parent="1" vertex="1" style="swimlane;startSize=27;horizontal=1;collapsible=0;fillColor=#e7eef9;swimlaneFillColor=#ffffff;strokeColor=#64748b;fontStyle=1;fontSize=15;">
+          <mxGeometry x="24" y="76" width="1912" height="210" as="geometry" />
         </mxCell>
-        <mxCell id="edge_resume" edge="1" parent="cand_pool" source="resume_doc" style="endArrow=none;dashed=1;dashPattern=2 3;html=1;strokeColor=light-dark(#333333,#cccccc);" target="apply" value="">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="company" value="Компанія" parent="1" vertex="1" style="swimlane;startSize=27;horizontal=1;collapsible=0;fillColor=#e7eef9;swimlaneFillColor=#ffffff;strokeColor=#64748b;fontStyle=1;fontSize=15;">
+          <mxGeometry x="24" y="322" width="1912" height="534" as="geometry" />
         </mxCell>
-        <mxCell id="comp_pool" parent="1" style="html=1;whiteSpace=wrap;strokeWidth=1;verticalAlign=top;fillColor=light-dark(#ffffde,#1f2020);strokeColor=light-dark(#aaaa33,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" value="Компанія" vertex="1">
-          <mxGeometry height="1260" width="860" x="280" y="20" as="geometry" />
+        <mxCell id="manager" value="Керівник підрозділу" parent="company" vertex="1" style="swimlane;startSize=27;horizontal=1;collapsible=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#94a3b8;fontSize=13;fontStyle=1;">
+          <mxGeometry x="0" y="28" width="1912" height="125" as="geometry" />
         </mxCell>
-        <mxCell id="lane_mgr" parent="comp_pool" style="html=1;whiteSpace=wrap;strokeWidth=1;verticalAlign=top;fillColor=light-dark(#ffffde,#1f2020);strokeColor=light-dark(#aaaa33,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" value="Керівник" vertex="1">
-          <mxGeometry height="1200" width="230" x="20" y="40" as="geometry" />
+        <mxCell id="hr" value="HR-менеджер" parent="company" vertex="1" style="swimlane;startSize=27;horizontal=1;collapsible=0;fillColor=#f2f6fd;swimlaneFillColor=#f2f6fd;strokeColor=#94a3b8;fontSize=13;fontStyle=1;">
+          <mxGeometry x="0" y="153" width="1912" height="257" as="geometry" />
         </mxCell>
-        <mxCell id="interview" parent="lane_mgr" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" value="Співбесіда" vertex="1">
-          <mxGeometry height="54" width="140" x="45" y="340" as="geometry" />
+        <mxCell id="admin" value="Адміністратор" parent="company" vertex="1" style="swimlane;startSize=27;horizontal=1;collapsible=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#94a3b8;fontSize=13;fontStyle=1;">
+          <mxGeometry x="0" y="410" width="1912" height="124" as="geometry" />
         </mxCell>
-        <mxCell id="xor_fit" parent="lane_mgr" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=14;" value="Кандидат підходить?" vertex="1">
-          <mxGeometry height="90" width="140" x="45" y="450" as="geometry" />
+        <mxCell id="cstart" value="" parent="candidate" vertex="1" style="ellipse;aspect=fixed;fillColor=#e9f9f0;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
+          <mxGeometry x="181" y="85" width="38" height="38" as="geometry" />
         </mxCell>
-        <mxCell id="e_int_xor" edge="1" parent="lane_mgr" source="interview" style="endArrow=block;endFill=1;html=1;strokeColor=light-dark(#333333,#cccccc);" target="xor_fit" value="">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="cstart-label" value="Пошук роботи" parent="candidate" vertex="1" style="text;strokeColor=none;whiteSpace=wrap;align=center;fontSize=12;">
+          <mxGeometry x="113" y="125" width="174" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="lane_hr" parent="comp_pool" style="html=1;whiteSpace=wrap;strokeWidth=1;verticalAlign=top;fillColor=light-dark(#ffffde,#1f2020);strokeColor=light-dark(#aaaa33,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" value="HR" vertex="1">
-          <mxGeometry height="1200" width="360" x="250" y="40" as="geometry" />
+        <mxCell id="apply" value="Подати резюме" parent="candidate" vertex="1" style="rounded=1;fillColor=#e8f1ff;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
+          <mxGeometry x="250" y="76.5" width="140" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="start" parent="lane_hr" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=15;" value="Початок" vertex="1">
-          <mxGeometry height="80" width="80" x="140" y="50" as="geometry" />
+        <mxCell id="cv" value="Резюме" parent="candidate" vertex="1" style="shape=note;size=12;fillColor=#fff7df;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
+          <mxGeometry x="415" y="27" width="140" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="create" parent="lane_hr" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" value="Створити вакансію" vertex="1">
-          <mxGeometry height="54" width="190" x="85" y="170" as="geometry" />
+        <mxCell id="cend-application" value="" parent="candidate" vertex="1" style="ellipse;aspect=fixed;strokeWidth=3;fillColor=#e9f9f0;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
+          <mxGeometry x="584" y="85" width="38" height="38" as="geometry" />
         </mxCell>
-        <mxCell id="e_start_create" edge="1" parent="lane_hr" source="start" style="endArrow=block;endFill=1;html=1;strokeColor=light-dark(#333333,#cccccc);" target="create" value="">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="cend-application-label" value="Резюме подано" parent="candidate" vertex="1" style="text;strokeColor=none;whiteSpace=wrap;align=center;fontSize=12;">
+          <mxGeometry x="516" y="125" width="174" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="reject" parent="lane_hr" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=15;" value="Надіслати відмову" vertex="1">
-          <mxGeometry height="54" width="155" x="15" y="560" as="geometry" />
+        <mxCell id="offer-in" value="✉" parent="candidate" vertex="1" style="ellipse;aspect=fixed;fillColor=#f6ecff;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
+          <mxGeometry x="791" y="85" width="38" height="38" as="geometry" />
         </mxCell>
-        <mxCell id="end_reject" parent="lane_hr" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeWidth=3;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=14;" value="Процес завершено" vertex="1">
-          <mxGeometry height="100" width="100" x="42.5" y="660" as="geometry" />
+        <mxCell id="offer-in-label" value="Офер отримано" parent="candidate" vertex="1" style="text;strokeColor=none;whiteSpace=wrap;align=center;fontSize=12;">
+          <mxGeometry x="723" y="125" width="174" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="e_rej_end" edge="1" parent="lane_hr" source="reject" style="endArrow=block;endFill=1;html=1;strokeColor=light-dark(#333333,#cccccc);" target="end_reject" value="">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="reply" value="×" parent="candidate" vertex="1" style="rhombus;fillColor=#fff7df;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
+          <mxGeometry x="882" y="80" width="48" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="offer" parent="lane_hr" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=15;" value="Надіслати офер" vertex="1">
-          <mxGeometry height="54" width="155" x="190" y="560" as="geometry" />
+        <mxCell id="reply-label" value="Прийняти офер?" parent="candidate" vertex="1" style="text;strokeColor=none;whiteSpace=wrap;align=center;fontSize=12;">
+          <mxGeometry x="814" y="130" width="184" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="and_split" parent="lane_hr" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=28;fontStyle=1;" value="+" vertex="1">
-          <mxGeometry height="60" width="60" x="237.5" y="650" as="geometry" />
+        <mxCell id="accept" value="Надіслати згоду" parent="candidate" vertex="1" style="rounded=1;fillColor=#e8f1ff;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
+          <mxGeometry x="976" y="30" width="140" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="e_offer_and1" edge="1" parent="lane_hr" source="offer" style="endArrow=block;endFill=1;html=1;strokeColor=light-dark(#333333,#cccccc);" target="and_split" value="">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="refuse" value="Надіслати відмову" parent="candidate" vertex="1" style="rounded=1;fillColor=#e8f1ff;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
+          <mxGeometry x="976" y="127" width="140" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="card" parent="lane_hr" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=15;" value="Створити картку" vertex="1">
-          <mxGeometry height="54" width="155" x="190" y="750" as="geometry" />
+        <mxCell id="cend-yes" value="" parent="candidate" vertex="1" style="ellipse;aspect=fixed;strokeWidth=3;fillColor=#e9f9f0;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
+          <mxGeometry x="1181" y="38.5" width="38" height="38" as="geometry" />
         </mxCell>
-        <mxCell id="e_and1_card" edge="1" parent="lane_hr" source="and_split" style="endArrow=block;endFill=1;html=1;strokeColor=light-dark(#333333,#cccccc);" target="card" value="">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="cend-yes-label" value="Офер прийнято" parent="candidate" vertex="1" style="text;strokeColor=none;whiteSpace=wrap;align=center;fontSize=12;">
+          <mxGeometry x="1113" y="78.5" width="174" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="and_join" parent="lane_hr" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=28;fontStyle=1;" value="+" vertex="1">
-          <mxGeometry height="60" width="60" x="237.5" y="845" as="geometry" />
+        <mxCell id="cend-no" value="" parent="candidate" vertex="1" style="ellipse;aspect=fixed;strokeWidth=3;fillColor=#e9f9f0;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
+          <mxGeometry x="1181" y="135.5" width="38" height="38" as="geometry" />
         </mxCell>
-        <mxCell id="e_card_and2" edge="1" parent="lane_hr" source="card" style="endArrow=block;endFill=1;html=1;strokeColor=light-dark(#333333,#cccccc);" target="and_join" value="">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="cend-no-label" value="Кандидат відмовився" parent="candidate" vertex="1" style="text;strokeColor=none;whiteSpace=wrap;align=center;fontSize=12;">
+          <mxGeometry x="1113" y="175.5" width="174" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="onboarding" parent="lane_hr" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" value="Онбординг" vertex="1">
-          <mxGeometry height="64" width="155" x="190" y="945" as="geometry" />
+        <mxCell id="start" value="" parent="manager" vertex="1" style="ellipse;aspect=fixed;fillColor=#e9f9f0;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
+          <mxGeometry x="126" y="25" width="38" height="38" as="geometry" />
         </mxCell>
-        <mxCell id="onboarding_plus" parent="onboarding" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fillColor=none;strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;fontStyle=1;" value="+" vertex="1">
-          <mxGeometry height="20" width="20" x="67.5" y="44" as="geometry" />
+        <mxCell id="start-label" value="Запит на вакансію" parent="manager" vertex="1" style="text;strokeColor=none;whiteSpace=wrap;align=center;fontSize=12;">
+          <mxGeometry x="58" y="65" width="174" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="e_and2_onb" edge="1" parent="lane_hr" source="and_join" style="endArrow=block;endFill=1;html=1;strokeColor=light-dark(#333333,#cccccc);" target="onboarding" value="">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="open" value="Створити вакансію" parent="hr" vertex="1" style="rounded=1;fillColor=#e8f1ff;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
+          <mxGeometry x="199" y="43" width="140" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="end_hire" parent="lane_hr" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeWidth=3;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=14;" value="Успішний найм" vertex="1">
-          <mxGeometry height="100" width="100" x="217.5" y="1055" as="geometry" />
+        <mxCell id="next" value="Відібрати&#10;наступного кандидата" parent="hr" vertex="1" style="rounded=1;fillColor=#e8f1ff;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
+          <mxGeometry x="390" y="43" width="140" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="e_onb_end" edge="1" parent="lane_hr" source="onboarding" style="endArrow=block;endFill=1;html=1;strokeColor=light-dark(#333333,#cccccc);" target="end_hire" value="">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="available" value="×" parent="hr" vertex="1" style="rhombus;fillColor=#fff7df;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
+          <mxGeometry x="576" y="46.5" width="48" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lane_admin" parent="comp_pool" style="html=1;whiteSpace=wrap;strokeWidth=1;verticalAlign=top;fillColor=light-dark(#ffffde,#1f2020);strokeColor=light-dark(#aaaa33,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" value="Адміністратор" vertex="1">
-          <mxGeometry height="1200" width="230" x="610" y="40" as="geometry" />
+        <mxCell id="available-label" value="Є кандидат?" parent="hr" vertex="1" style="text;strokeColor=none;whiteSpace=wrap;align=center;fontSize=12;">
+          <mxGeometry x="508" y="96.5" width="184" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="account" parent="lane_admin" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=15;" value="Створити обліковий запис" vertex="1">
-          <mxGeometry height="54" width="180" x="25" y="750" as="geometry" />
+        <mxCell id="interview" value="Провести співбесіду" parent="manager" vertex="1" style="rounded=1;fillColor=#e8f1ff;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
+          <mxGeometry x="537" y="16.5" width="140" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="e_xor_rej" edge="1" parent="comp_pool" source="xor_fit" style="endArrow=block;endFill=1;html=1;strokeColor=light-dark(#333333,#cccccc);fontSize=15;" target="reject" value="Відмова">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="qualified" value="×" parent="manager" vertex="1" style="rhombus;fillColor=#fff7df;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
+          <mxGeometry x="739" y="20" width="48" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="e_xor_off" edge="1" parent="comp_pool" source="xor_fit" style="endArrow=block;endFill=1;html=1;strokeColor=light-dark(#333333,#cccccc);fontSize=15;" target="offer" value="Офер">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="qualified-label" value="Кандидат підходить?" parent="manager" vertex="1" style="text;strokeColor=none;whiteSpace=wrap;align=center;fontSize=12;">
+          <mxGeometry x="671" y="70" width="184" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="e_and1_acc" edge="1" parent="comp_pool" source="and_split" style="endArrow=block;endFill=1;html=1;strokeColor=light-dark(#333333,#cccccc);" target="account" value="">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="nohire" value="" parent="hr" vertex="1" style="ellipse;aspect=fixed;strokeWidth=3;fillColor=#e9f9f0;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
+          <mxGeometry x="581" y="162" width="38" height="38" as="geometry" />
         </mxCell>
-        <mxCell id="e_acc_and2" edge="1" parent="comp_pool" source="account" style="endArrow=block;endFill=1;html=1;strokeColor=light-dark(#333333,#cccccc);" target="and_join" value="">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="nohire-label" value="Вакансію закрито&#10;без найму" parent="hr" vertex="1" style="text;strokeColor=none;whiteSpace=wrap;align=center;fontSize=12;">
+          <mxGeometry x="513" y="202" width="174" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="e_create_apply" edge="1" parent="1" source="create" style="endArrow=block;endFill=1;dashed=1;dashPattern=2 3;html=1;strokeColor=light-dark(#333333,#cccccc);" target="apply" value="">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="offer" value="Надіслати офер" parent="hr" vertex="1" style="rounded=1;fillColor=#e8f1ff;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
+          <mxGeometry x="776" y="43" width="140" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="e_apply_int" edge="1" parent="1" source="apply" style="endArrow=block;endFill=1;dashed=1;dashPattern=2 3;html=1;strokeColor=light-dark(#333333,#cccccc);" target="interview" value="">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="response" value="◎" parent="hr" vertex="1" style="rhombus;fillColor=#fff7df;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
+          <mxGeometry x="944" y="46.5" width="48" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="response-marker" value="" parent="response" vertex="1" style="shape=mxgraph.basic.pentagon;strokeColor=#273e61;fillColor=#fff7df;">
+          <mxGeometry x="19" y="19" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="response-label" value="Чекати на відповідь" parent="hr" vertex="1" style="text;strokeColor=none;whiteSpace=wrap;align=center;fontSize=12;">
+          <mxGeometry x="876" y="96.5" width="184" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="received-yes" value="✉" parent="hr" vertex="1" style="ellipse;aspect=fixed;strokeWidth=2;fillColor=#f6ecff;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
+          <mxGeometry x="1056" y="16" width="38" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="received-yes-label" value="Згода" parent="hr" vertex="1" style="text;strokeColor=none;whiteSpace=wrap;align=center;fontSize=12;">
+          <mxGeometry x="988" y="56" width="174" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="received-no" value="✉" parent="hr" vertex="1" style="ellipse;aspect=fixed;strokeWidth=2;fillColor=#f6ecff;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
+          <mxGeometry x="1056" y="114" width="38" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="received-no-label" value="Відмова" parent="hr" vertex="1" style="text;strokeColor=none;whiteSpace=wrap;align=center;fontSize=12;">
+          <mxGeometry x="988" y="154" width="174" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="split" value="+" parent="hr" vertex="1" style="rhombus;fillColor=#fff7df;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
+          <mxGeometry x="1186" y="11" width="48" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="split-label" value="Розпочати оформлення" parent="hr" vertex="1" style="text;strokeColor=none;whiteSpace=wrap;align=center;fontSize=12;">
+          <mxGeometry x="1118" y="61" width="184" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="card" value="Створити картку" parent="hr" vertex="1" style="rounded=1;fillColor=#e8f1ff;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
+          <mxGeometry x="1286" y="7.5" width="140" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="account" value="Створити&#10;обліковий запис" parent="admin" vertex="1" style="rounded=1;fillColor=#e8f1ff;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
+          <mxGeometry x="1286" y="35.5" width="140" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="join" value="+" parent="hr" vertex="1" style="rhombus;fillColor=#fff7df;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
+          <mxGeometry x="1491" y="11" width="48" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="join-label" value="Синхронізація" parent="hr" vertex="1" style="text;strokeColor=none;whiteSpace=wrap;align=center;fontSize=12;">
+          <mxGeometry x="1423" y="61" width="184" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="onboard" value="Онбординг&#10;у перший день&#10;⊞" parent="hr" vertex="1" style="rounded=1;fillColor=#e8f1ff;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
+          <mxGeometry x="1586" y="7.5" width="140" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="hired" value="" parent="hr" vertex="1" style="ellipse;aspect=fixed;strokeWidth=3;fillColor=#e9f9f0;whiteSpace=wrap;html=0;strokeColor=#273e61;fontColor=#172b45;fontSize=13;align=center;verticalAlign=middle;">
+          <mxGeometry x="1771" y="16" width="38" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="hired-label" value="Працівника найнято" parent="hr" vertex="1" style="text;strokeColor=none;whiteSpace=wrap;align=center;fontSize=12;">
+          <mxGeometry x="1703" y="56" width="174" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-0" value="" parent="1" source="cstart" target="apply" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="258.5" y="180.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-1" value="" parent="1" source="apply" target="cv" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;entryX=0;entryY=0.5;dashed=1;dashPattern=1 4;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="344" y="130.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-2" value="" parent="1" source="apply" target="cend-application" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="511.0" y="180.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-3" value="" parent="1" source="offer-in" target="reply" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="879.5" y="180.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-4" value="Так" parent="1" source="reply" target="accept" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;entryX=0;entryY=0.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="930" y="133.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-5" value="Ні" parent="1" source="reply" target="refuse" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0;entryY=0.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" x="12" y="15" />
+            <Array as="points">
+              <mxPoint x="930" y="230.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-6" value="" parent="1" source="accept" target="cend-yes" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1172.5" y="133.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-7" value="" parent="1" source="refuse" target="cend-no" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1172.5" y="230.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-8" value="" parent="1" source="start" target="open" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0;entryY=0.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="169" y="545.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-9" value="" parent="1" source="open" target="next" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="388.5" y="545.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-10" value="" parent="1" source="next" target="available" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="577.0" y="545.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-11" value="Так" parent="1" source="available" target="interview" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;entryX=0.5;entryY=1;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="624.0" y="471.5" />
+              <mxPoint x="631.0" y="471.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-12" value="Ні" parent="1" source="available" target="nohire" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" x="31" y="7" />
+            <Array as="points">
+              <mxPoint x="624.0" y="603.25" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-13" value="" parent="1" source="interview" target="qualified" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="732.0" y="394.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-14" value="Ні" parent="1" source="qualified" target="next" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0.5;entryY=0;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="734" y="394" />
+              <mxPoint x="734" y="460" />
+              <mxPoint x="484" y="460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-15" value="Так" parent="1" source="qualified" target="offer" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="787" y="458" />
+              <mxPoint x="870" y="458" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-16" value="" parent="1" source="offer" target="response" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="954.0" y="545.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-17" value="" parent="1" source="response" target="received-yes" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1048.0" y="545.5" />
+              <mxPoint x="1048.0" y="510.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-18" value="" parent="1" source="response" target="received-no" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1048.0" y="545.5" />
+              <mxPoint x="1048.0" y="608.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-19" value="" parent="1" source="received-no" target="next" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=1;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1099" y="702" />
+              <mxPoint x="484" y="702" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-20" value="" parent="1" source="received-yes" target="split" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1164.0" y="510.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-21" value="" parent="1" source="split" target="card" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1284.0" y="510.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-22" value="" parent="1" source="split" target="account" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0;entryY=0.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1234" y="795" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-23" value="" parent="1" source="card" target="join" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1482.5" y="510.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-24" value="" parent="1" source="account" target="join" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0.5;entryY=1;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1539" y="795" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-25" value="" parent="1" source="join" target="onboard" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1586.5" y="510.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-26" value="" parent="1" source="onboard" target="hired" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1772.5" y="510.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-27" value="Резюме" parent="1" source="apply" target="next" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=1;startArrow=oval;startFill=0;endArrow=block;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="344" y="321" />
+              <mxPoint x="484" y="321" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-28" value="" parent="1" source="offer" target="offer-in" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;entryX=0.5;entryY=1;dashed=1;startArrow=oval;startFill=0;endArrow=block;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="870" y="298" />
+              <mxPoint x="834" y="298" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-29" value="" parent="1" source="accept" target="received-yes" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=1;startArrow=oval;startFill=0;endArrow=block;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1070" y="285" />
+              <mxPoint x="1183" y="285" />
+              <mxPoint x="1183" y="458" />
+              <mxPoint x="1099" y="458" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-30" value="" parent="1" source="refuse" target="received-no" edge="1" style="edgeStyle=segmentEdgeStyle;html=0;rounded=0;strokeColor=#314867;fontSize=12;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=1;startArrow=oval;startFill=0;endArrow=block;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1070" y="309" />
+              <mxPoint x="1149" y="309" />
+              <mxPoint x="1149" y="576" />
+              <mxPoint x="1099" y="576" />
+            </Array>
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>

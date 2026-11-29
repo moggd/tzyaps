@@ -1,0 +1,31 @@
+# Сценарії публічного demo
+
+Клас `OrangeHrmUiTest`, окремий Chrome на метод і явні очікування, тег `ui`. Автоматизовано визначені контрольні точки кейсів спринту 3.
+
+| TC · метод | Дія і локатор | Перевірка |
+|---|---|---|
+| TC-001 · validLoginAndLogout | name=username, name=password, button[type=submit], назви модулів, меню Logout | Форма маскує пароль, відкривається Dashboard, видно ключові модулі, вихід повертає Login |
+| TC-002 · invalidPassword | Ввести неправильний пароль один раз, чекати [role=alert] | Invalid credentials за F-20, форма доступна після відмови |
+| TC-004 · usernameBelowMinimum | Admin → Add, поле Username під власним label, Save | Менше 5 символів відхилено, маршрут створення лишається |
+| TC-009 · employeeProfileTabs | My Info, вкладки за linkText | Є 10 вкладок, Personal Details, Contact Details та Job відкривають свої розділи |
+| TC-020 · employeeNameRequired | PIM → Add Employee, Save, помилки поряд з name=firstName і name=lastName | Позначка *, два Required, Add Employee лишається відкритою |
+| TC-032 · emptyLoginFieldsAreRequired | Login, кнопка submit, видимі span Required | Два Required, поля й маршрут входу лишаються доступними |
+
+[Тест Selenium IDE TC-032](../selenium-ide/personal.side) додано у форматі SIDE. Використано команди open, click, waitForElementVisible, assertElementPresent, assertText і verifyText. [Java-експорт](../selenium-ide/export/) створено офіційним експортером. Відтворення виконано [Selenium IDE SIDE Runner](sprint4/ui/selenium-ide.log) з одним воркером. У [графічному Selenium IDE](sprint4/ui/selenium-ide-desktop.log) перевірено початкові дев’ять команд. Пізніше натискання Login записано в режимі Record і додано на місце кроку Click. Основний локатор уточнено. [Запис](sprint4/ui/selenium-ide-record.log) · [перший запуск з тайм-аутом](sprint4/ui/selenium-ide-first-replay.log) · [успішне відтворення С4](sprint4/ui/selenium-ide-recorded-replay.log) · [незалежне відтворення С5](sprint5/ui/selenium-ide-recorded-replay.log).
+
+Результати WebDriver — [С4](sprint4/ui/maven.log) і [С5](sprint5/ui/maven.log).
+
+## Адресні перевірки після незалежного аудиту
+
+Історичний прогін 28.11 включає шість методів. Код цієї редакції має окрему особисту рецензію Марка від 29.11 для `04fcef9`. Наведені нижче зміни перевірив Codex у додаткових запусках на Chrome 158 та JDK 17. Вони обліковуються окремо від 149 історичних пар.
+
+| Перевірка | Уточнення | Фактичний результат 29.11.2026 |
+|---|---|---|
+| TC-004 | Після Save очікування заново знаходить групу Username й звіряє повідомлення. Форма лишається відкритою. Інші поля не заповнюються. Це контроль повідомлення про довжину. | Passed, 23:33:15. |
+| TC-032 | Окремо перевірено видиме `Required` у найближчій групі кожного поля. Маршрут лишається Login. HTTP-запит окремо не вимірюється. | Passed, 23:33:15. |
+| GUI-70 · дотична перевірка TC-010/041 | Під власним ESS обрано тип, перевірено формат балансу, наявність полів From Date, To Date, Comments і кнопки Apply. Поля дат не заповнювали, заявку не подавали. | Passed, 23:33:56. Перед успішними запусками відновлено синтетичний ESS і його ліміт. |
+| TC-009 · історичний | Видимість десяти вкладок і відкриття трьох. | Обсяг історичної перевірки збережено. |
+
+[Журнал точкового запуску](sprint4/ui/audit-targeted/maven-targeted.log) містить три успішні перевірки, зокрема початкову перевірку полів Leave після відновлення ліміту. [Окремий запуск форми](sprint4/ui/audit-targeted/maven-leave.log) і [Surefire XML](sprint4/ui/audit-targeted/TEST-OrangeHrmUiTest-leave.xml) підтверджують завершену версію перевірки. Копії журналів очищено від локальних імен. Підтвердження поведінки форми не замінює замір зручності TC-030.
+
+Селектор у команді першого запуску: `-Dtest=OrangeHrmUiTest#usernameBelowMinimum+emptyLoginFieldsAreRequired+leaveApplicationFormForOwnEmployee`. Окремий запуск мав селектор `-Dtest=OrangeHrmUiTest#leaveApplicationFormForOwnEmployee`. Обидва запускали з `-DexcludedGroups=none`.
