@@ -1,0 +1,14 @@
+# Комплект матеріалів для викладача
+
+П3 «Персонал+» · Бригада С · ФБ-46 · 29.11.2026
+
+| Частина | Файли та докази |
+|---|---|
+| С1–2 та правила | [Склад і ротація](../team/charter.md), [С1](../sprint1/), [виправлена SRS](../sprint2/SRS-1.1.md), [аудит вимог](../sprint2/reconciliation.md), [план тестування](../sprint2/test-plan.md). |
+| С3 | [Тест-кейси й рецензії](../sprint3/test-cases.xlsx), [журнал](../sprint3/execution-log.xlsx), [дефекти й посилання на докази](../sprint3/bug-reports.md), [Definition of Done](../sprint3/FINAL_CHECKLIST.md), [розподіл задач](../sprint3/task-board.md). |
+| С4 | [Склад досьє](../sprint4/README.md), [Maven POM](../../pom.xml), [JUnit та WebDriver](../../src/test/java/ua/kpi/tzyapz/personal/), [покриття BL](../coverage-matrix.md), [UI-сценарії та Selenium IDE](../ui-scenarios.md), [дефекти модуля](../sprint4/module-defects.md). |
+| С5 | [Журнал регресії](regression-log.xlsx), [матриця](traceability-matrix.xlsx), [повтор дефектів](defects-regression.md), [Surefire v1](surefire-final-v1/), [Surefire v2](surefire-final-v2/), [PDF звіту](quality-report.pdf), [DOCX звіту](quality-report.docx). |
+| Внески й рецензування | [Чотири PR і SHA](../team/individual-junit.md), [рецензії](../team/review-confirmations.md), [базові класи](../team/base-test-reviews.md), [робочі місця](../team/workstation-evidence.md). |
+| Захист і стан здачі | [Презентація](presentation.pdf), [картки виступів](../team/defense-cards.md), [матеріали ретро](../team/retro-preparation.md), [підсумковий аудит](final-audit.md), [решта особистих дій](../team/remaining-personal-actions.md), [узгодження трекера](issues-publication.md). |
+
+Контрольна редакція JUnit — [c5d12fc](https://github.com/moggd/tzyaps/commit/c5d12fc08233e9c6a56df676eb11eaab3c1914fa). Навчальні ZIP беруться з курсу. Початкові архіви й оригінали персональних скриншотів не входять до цього комплекту.
