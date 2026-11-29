@@ -1,5 +1,7 @@
 # Чотири персональні коміти у GitHub Web
 
+**Виконано 29.11.2026.** PR #4–#7 злиті. Нижче збережено попередню інструкцію. [Реєстр PR і комітів](individual-junit.md)
+
 Учасник входить у власний GitHub-акаунт з доступом на запис до `moggd/tzyaps`. Якщо доступу ще немає, власник відкриває [Settings → Collaborators](https://github.com/moggd/tzyaps/settings/access), натискає **Add people**, обирає GitHub-логін і надсилає запрошення. Учасник приймає його під своїм акаунтом. [Як запросити collaborator](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/inviting-collaborators-to-a-personal-repository)
 
 | Учасник | Завантажити лише цей готовий файл з локального пакета | Назва особистої гілки | Повідомлення коміту |
