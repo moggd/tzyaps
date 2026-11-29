@@ -7,13 +7,13 @@
 [INFO] Loaded 24663 auto-discovered prefixes for remote repository central (prefixes-central.txt)
 [INFO]
 [INFO] --- resources:3.5.0:resources (default-resources) @ personal-module ---
-[INFO] skip non existing resourceDirectory /Users/markomikulak/kpi-sqa-sprint1/src/main/resources
+[INFO] skip non existing resourceDirectory /Users/[local-user]/kpi-sqa-sprint1/src/main/resources
 [INFO]
 [INFO] --- compiler:3.13.0:compile (default-compile) @ personal-module ---
 [INFO] Nothing to compile - all classes are up to date.
 [INFO]
 [INFO] --- resources:3.5.0:testResources (default-testResources) @ personal-module ---
-[INFO] skip non existing resourceDirectory /Users/markomikulak/kpi-sqa-sprint1/src/test/resources
+[INFO] skip non existing resourceDirectory /Users/[local-user]/kpi-sqa-sprint1/src/test/resources
 [INFO]
 [INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ personal-module ---
 [INFO] Nothing to compile - all classes are up to date.

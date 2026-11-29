@@ -51,7 +51,7 @@
 * **E6:** HR-менеджер бачить звіт по залишках відпусток.
 
 ## 5. Посилання
-* [Беклог вимог](backlog.md)
+* [Беклог XLSX](backlog.xlsx) · [Опис](backlog.md)
 * [BPMN Найм працівника](bpmn/01_hiring.pdf)
 * [BPMN Відпустки](bpmn/02_leave.pdf)
 * Поточна версія (demo): https://opensource-demo.orangehrmlive.com
