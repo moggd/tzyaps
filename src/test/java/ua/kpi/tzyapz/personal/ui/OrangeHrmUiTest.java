@@ -11,6 +11,7 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.condition.EnabledIfEnvironmentVariable;
 import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.Keys;
@@ -72,8 +73,12 @@ class OrangeHrmUiTest {
     }
 
     private void signIn() {
-        visible(USERNAME).sendKeys(displayedCredential("Username"));
-        visible(PASSWORD).sendKeys(displayedCredential("Password"));
+        signIn(displayedCredential("Username"), displayedCredential("Password"));
+    }
+
+    private void signIn(String username, String password) {
+        visible(USERNAME).sendKeys(username);
+        visible(PASSWORD).sendKeys(password);
         click(SUBMIT);
         visible(DASHBOARD);
     }
@@ -125,10 +130,10 @@ class OrangeHrmUiTest {
     @DisplayName("TC-004 · F-30 · Username із чотирьох символів")
     void usernameBelowMinimum() {
         addUser();
-        WebElement usernameGroup = visible(fieldGroup("Username"));
-        usernameGroup.findElement(By.cssSelector("input")).sendKeys("usr4", Keys.TAB);
+        By group = fieldGroup("Username");
+        visible(group).findElement(By.cssSelector("input")).sendKeys("usr4", Keys.TAB);
         click(SUBMIT);
-        wait.until(d -> usernameGroup.getText().contains("Should be at least 5 characters"));
+        wait.until(textToBePresentInElementLocated(group, "Should be at least 5 characters"));
         assertTrue(driver.getCurrentUrl().endsWith("/admin/saveSystemUser"));
         signOut();
     }
@@ -174,11 +179,31 @@ class OrangeHrmUiTest {
     @DisplayName("TC-032 · GUI-40, U-10 · Порожня форма входу")
     void emptyLoginFieldsAreRequired() {
         click(SUBMIT);
-        By required = By.xpath("//span[normalize-space()='Required']");
-        wait.until(numberOfElementsToBe(required, 2));
-        assertAll("Форма входу",
-                () -> assertTrue(visible(USERNAME).isDisplayed()),
-                () -> assertTrue(visible(PASSWORD).isDisplayed()),
-                () -> assertTrue(driver.getCurrentUrl().endsWith("/auth/login")));
+        for (String name : List.of("username", "password")) {
+            By required = By.xpath("//input[@name='" + name
+                    + "']/ancestor::div[contains(@class,'oxd-input-group')][1]//span[normalize-space()='Required']");
+            assertEquals("Required", visible(required).getText(), name);
+        }
+        assertTrue(driver.getCurrentUrl().endsWith("/auth/login"));
+    }
+
+    @Test
+    @EnabledIfEnvironmentVariable(named = "ORANGEHRM_ESS_USERNAME", matches = ".+")
+    @DisplayName("TC-010 / GUI-70 · контроль форми Apply Leave без подання")
+    void leaveApplicationFormForOwnEmployee() {
+        String password = System.getenv("ORANGEHRM_ESS_PASSWORD");
+        assertTrue(password != null && !password.isBlank(), "Потрібен пароль власного ESS");
+        signIn(System.getenv("ORANGEHRM_ESS_USERNAME"), password);
+        click(By.linkText("Leave"));
+        click(By.xpath("//*[self::a or self::button][normalize-space()='Apply']"));
+        visible(By.xpath("//h6[normalize-space()='Apply Leave']"));
+        visible(fieldGroup("Leave Type")).findElement(By.cssSelector(".oxd-select-text")).click();
+        click(By.xpath("(//*[@role='option'][normalize-space()!='-- Select --'])[1]"));
+        wait.until(textMatches(fieldGroup("Leave Balance"), java.util.regex.Pattern.compile("\\d+\\.\\d{2}\\s+Day\\(s\\)")));
+        for (String field : List.of("From Date", "To Date", "Comments")) {
+            assertTrue(visible(fieldGroup(field)).isDisplayed(), field);
+        }
+        assertTrue(visible(button("Apply")).isDisplayed());
+        signOut();
     }
 }

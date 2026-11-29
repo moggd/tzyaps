@@ -23,6 +23,10 @@ python3 scripts/prepare-module.py v2 _materials/*5_code.zip
 mvn -f .qa-local/v2/pom.xml clean test
 ```
 
-На macOS із Homebrew встановіть JDK 17 через формулу `openjdk@17` і вкажіть його шлях у `JAVA_HOME`, якщо `mvn -v` показує іншу версію. Для Selenium IDE відкрийте файл `selenium-ide/personal.side` і запустіть TC032 Empty Login. Підсумок v1/v2 з фактичними падіннями — [протокол](docs/surefire-summary.md).
+Перед прогоном перевірте, що саме Maven використовує JDK 17. На macOS можна встановити `openjdk@17` через Homebrew та встановити `JAVA_HOME="$(brew --prefix openjdk@17)/libexec/openjdk.jdk/Contents/Home"`. Наведені команди модульного прогону повертають ненульовий код через відтворені дефекти. Surefire зберігає результати в `target/surefire-reports` кожної копії.
+
+Для запуску лише WebDriver вкажіть обидва параметри `-Dtest=OrangeHrmUiTest -DexcludedGroups=none`. Без фільтра Maven включить і модульні тести. Опційна перевірка форми Leave потребує змінних середовища `ORANGEHRM_ESS_USERNAME` і `ORANGEHRM_ESS_PASSWORD` для власного синтетичного ESS. Без них базові сценарії запускаються окремо. Не зберігайте ці значення в репозиторії.
+
+Якщо існує попередня підготовлена копія `.qa-local/v2`, скрипт захищає її від перезапису зміненими тестовими файлами. Для перевірки іншої редакції підготуйте v2 у новій робочій копії Git. Для Selenium IDE відкрийте файл `selenium-ide/personal.side` і запустіть TC032 Empty Login. Підсумок v1/v2 з фактичними падіннями — [протокол](docs/surefire-summary.md).
 
 Тести розроблено за допомогою Codex. Особисті внески, рецензування та захист підтверджує команда.
