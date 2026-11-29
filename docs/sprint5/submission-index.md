@@ -4,7 +4,7 @@
 
 | Частина | Файли та докази |
 |---|---|
-| С1–2 та правила | [Склад і ротація](../team/charter.md), [С1](../sprint1/), [беклог](../sprint1/backlog.xlsx), [виправлена SRS](../sprint2/SRS-1.1.md), [реєстр дефектів вимог](../sprint2/requirements-defects.xlsx), [звірка SRS](../sprint2/reconciliation.md), [план тестування](../sprint2/test-plan.md). |
+| С1–2 та правила | [Склад і ротація](../team/charter.md), [С1](../sprint1/), [беклог](../sprint1/backlog.xlsx), [виправлена SRS](../sprint2/SRS-1.1.md), [реєстр дефектів вимог](../sprint2/requirements-defects.xlsx), [звірка SRS](../sprint2/reconciliation.md), [план тестування](../sprint2/test-plan.md), [задачі С2](../sprint2/task-board.xlsx). |
 | С3 | [Тест-кейси й рецензії](../sprint3/test-cases.xlsx), [журнал](../sprint3/execution-log.xlsx), [дефекти й посилання на докази](../sprint3/bug-reports.md), [Definition of Done](../sprint3/FINAL_CHECKLIST.md), [розподіл задач](../sprint3/task-board.md). |
 | С4 | [Склад досьє](../sprint4/README.md), [Maven POM](../../pom.xml), [JUnit та WebDriver](../../src/test/java/ua/kpi/tzyapz/personal/), [покриття BL](../coverage-matrix.md), [UI-сценарії та Selenium IDE](../ui-scenarios.md), [дефекти модуля](../sprint4/module-defects.md). |
 | С5 | [Журнал регресії](regression-log.xlsx), [метрики](metrics.md), [матриця](traceability-matrix.xlsx), [повтор дефектів](defects-regression.md), [Surefire v1](surefire-final-v1/), [Surefire v2](surefire-final-v2/), [PDF звіту](quality-report.pdf), [DOCX звіту](quality-report.docx). |
