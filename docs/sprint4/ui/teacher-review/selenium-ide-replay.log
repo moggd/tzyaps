@@ -17,4 +17,4 @@ Test Suites: 1 passed, 1 total
 Tests:       1 passed, 1 total
 Snapshots:   0 total
 Time:        3.424 s
-Ran all test suites within paths "./.qa-local/teacher-review/work/ide-runner/dist/main.test.js".
+Ran all test suites within paths "<selenium-side-runner>/dist/main.test.js".

@@ -32,3 +32,7 @@
 [Журнал точкового запуску](sprint4/ui/audit-targeted/maven-targeted.log) містить три успішні перевірки, зокрема початкову перевірку полів Leave після відновлення ліміту. [Окремий запуск форми](sprint4/ui/audit-targeted/maven-leave.log) і [Surefire XML](sprint4/ui/audit-targeted/TEST-OrangeHrmUiTest-leave.xml) підтверджують завершену версію перевірки. Копії журналів очищено від локальних імен. Підтвердження поведінки форми не замінює замір зручності TC-030.
 
 Селектор у команді першого запуску: `-Dtest=OrangeHrmUiTest#usernameBelowMinimum+emptyLoginFieldsAreRequired+leaveApplicationFormForOwnEmployee`. Окремий запуск мав селектор `-Dtest=OrangeHrmUiTest#leaveApplicationFormForOwnEmployee`. Обидва запускали з `-DexcludedGroups=none`.
+
+## Повний контроль після доопрацювання С4
+
+30.11.2026 о 15:46:46 UTC+02:00 завершено прогін редакції `4a3300c178791dc0f66e866aafa496ccc9807871` на JDK 17, Selenium 4.21.0 та Chrome 158.0.8127.37. TC-001, TC-002, TC-004, TC-009, TC-020, TC-032 і опційний TC-041 пройшли, без невдалих тверджень, помилок або пропусків. Для TC-009 прогін підтвердив очікування нового рядка та завантажених полів власного профілю. Для TC-004 підтверджено відхилення лише за довжиною. Для TC-041 підтверджено формат балансу без подання заявки. Докази — [Maven](sprint4/ui/teacher-review/maven-webdriver.log), [Surefire XML](sprint4/ui/teacher-review/TEST-OrangeHrmUiTest.xml). У копіях вилучено робочі шляхи й несуттєві системні метадані. Цей прогін є окремим доказом С4. Історичні 149 пар С5 залишаються без змін.
