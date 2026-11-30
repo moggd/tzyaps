@@ -1,0 +1,1365 @@
+{
+  "mode": "Браузерне інструментальне виконання сценаріїв С3",
+  "final": {
+    "TC-001": {
+      "status": "Passed",
+      "note": "Dashboard відкрився; Admin, PIM, Leave, Time, Recruitment, My Info, Performance, Dashboard, Directory, Maintenance, Claim, Buzz. Password type=password, Forgot your password=true. Logout повернув до Login.",
+      "start": "2026-11-30T15:11:01.235Z",
+      "end": "2026-11-30T15:11:05.743Z",
+      "role": "Без сесії",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-002": {
+      "status": "Passed",
+      "note": "Над формою Invalid credentials. URL /auth/login; F-20 виконано. Точний текст GUI-20 потребує рішення щодо суперечності.",
+      "start": "2026-11-30T15:11:06.312Z",
+      "end": "2026-11-30T15:11:10.443Z",
+      "role": "Без сесії",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-003": {
+      "status": "Passed",
+      "note": "Username KpiC6 (5 симв.). Після Save точний пошук повернув створений запис.",
+      "start": "2026-11-30T15:11:11.002Z",
+      "end": "2026-11-30T15:11:19.486Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/admin/viewSystemUsers",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-004": {
+      "status": "Passed",
+      "note": "Username Kc12 (4 симв.). Після Save форму залишено відкритою. Повідомлення: Should be at least 5 characters.",
+      "start": "2026-11-30T15:11:20.039Z",
+      "end": "2026-11-30T15:11:32.838Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/admin/saveSystemUser",
+      "file": "TC-004.png",
+      "extra": [
+        "TC-004-input.png"
+      ],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-005": {
+      "status": "Passed",
+      "note": "Username KpiCoqndaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa (41 симв.). Після Save форму залишено відкритою. Повідомлення: Should not exceed 40 characters.",
+      "start": "2026-11-30T15:11:33.393Z",
+      "end": "2026-11-30T15:11:46.069Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/admin/saveSystemUser",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-006": {
+      "status": "Failed",
+      "bug": "BUG-002",
+      "note": "Username КпіС_p0tl (9 симв.). Після Save точний пошук повернув створений запис.",
+      "start": "2026-11-30T15:11:46.620Z",
+      "end": "2026-11-30T15:11:54.852Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/admin/viewSystemUsers",
+      "file": "TC-006.png",
+      "extra": [
+        "TC-006-input.png"
+      ],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-007": {
+      "status": "Passed",
+      "note": "1280×720, масштаб 100%. Id / First (& Middle) Name / Last Name / Job Title / Employment Status / Sub Unit / Supervisor / Actions. усі стовпці вмістились. (206) Records Found",
+      "start": "2026-11-30T15:11:55.404Z",
+      "end": "2026-11-30T15:11:56.792Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-008": {
+      "status": "Passed",
+      "note": "Створено KpiC KpiCRmx3enhr6Add869, ID x3ep94ewh. Відкрито Personal Details. Success Successfully Saved ×",
+      "start": "2026-11-30T15:11:57.345Z",
+      "end": "2026-11-30T15:12:02.863Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/400",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-009": {
+      "status": "Passed",
+      "note": "Профіль KpiC KpiCRmx3enhr6; 10 вкладок: Personal Details, Contact Details, Emergency Contacts, Dependents, Immigration, Job, Salary, Report-to, Qualifications, Memberships",
+      "start": "2026-11-30T15:12:03.416Z",
+      "end": "2026-11-30T15:12:04.208Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/392",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-010": {
+      "status": "Passed",
+      "note": "Власна заявка 04–07.12, Pending Approval, 2.00 дні. 2026-04-12 to 2026-07-12 KpiC KpiCTmx3eryjs CAN - Bereavement 14.00 2.00 Pending Approval (2.00) KpiC repeat TC-010 Cancel",
+      "start": "2026-11-30T15:14:31.671Z",
+      "end": "2026-11-30T15:14:38.100Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/viewMyLeaveList",
+      "file": "TC-010-repeat.png",
+      "extra": [
+        "TC-010-repeat-form.png"
+      ],
+      "chrome": "158.0.8127.37",
+      "previousAttempt": "Blocked"
+    },
+    "TC-011": {
+      "status": "Passed",
+      "note": "To Date 2026-08-12 раніше за From Date 2026-09-12: To Date To date should be after from date",
+      "start": "2026-11-30T15:12:13.738Z",
+      "end": "2026-11-30T15:12:18.154Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/applyLeave",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-012": {
+      "status": "Passed",
+      "note": "Окрема власна заявка відображена з датою, типом та статусом. 2026-12-08 KpiC KpiCRmx3enhr6 CAN - Bereavement 15.00 1.00 Pending Approval (1.00) KpiC R TC-012 Cancel",
+      "start": "2026-11-30T15:12:18.706Z",
+      "end": "2026-11-30T15:12:26.880Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/viewMyLeaveList",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-013": {
+      "status": "Passed",
+      "note": "Власна заявка Pending Approval → Scheduled. 2026-09-12 KpiC KpiCTmx3eryjs CAN - Bereavement 11.00 1.00 Scheduled (1.00) KpiC repeat TC-013 Cancel",
+      "start": "2026-11-30T15:16:13.884Z",
+      "end": "2026-11-30T15:16:30.158Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/viewMyLeaveList",
+      "file": "TC-013-final.png",
+      "extra": [],
+      "chrome": "158.0.8127.37",
+      "previousAttempt": "Blocked"
+    },
+    "TC-014": {
+      "status": "Passed",
+      "note": "Власне призначення на 11.12 має Scheduled. 2026-11-12 KpiC KpiCTmx3eryjs CAN - Bereavement 12.00 1.00 Scheduled (1.00) KpiC repeat TC-014 Cancel",
+      "start": "2026-11-30T15:14:47.523Z",
+      "end": "2026-11-30T15:14:55.219Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/viewMyLeaveList",
+      "file": "TC-014-repeat.png",
+      "extra": [
+        "TC-014-repeat-form.png"
+      ],
+      "chrome": "158.0.8127.37",
+      "previousAttempt": "Blocked"
+    },
+    "TC-015": {
+      "status": "Passed",
+      "note": "Власному тестовому працівникові KpiCRmx3enhr6Bare призначено 2.50 дня. Тип CAN - Bereavement. Перевірено запис у списку.",
+      "start": "2026-11-30T15:12:43.993Z",
+      "end": "2026-11-30T15:12:51.550Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/viewLeaveEntitlements?empNumber=393&leaveTypeId=8&startDate=2026-01-01&endDate=2026-12-31",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-016": {
+      "status": "Passed",
+      "note": "У власному табелі після Save відображено 08:00 для понеділка. My Timesheet Timesheet Period Project Activity 30 Mon 1 Tue 2 Wed 3 Thu 4 Fri 5 Sat 6 Sun Total Apache Software Foundation - ASF - Phase 1 Bug Fixes 08:00 00:00 00:00 00:00 00:00 00:00 00:00 08:00 Total 08:00 00:00 00:00 00:00 00:00 00:00 00:00 08:00 Status: Not Submitted Edit Submit",
+      "start": "2026-11-30T15:12:52.103Z",
+      "end": "2026-11-30T15:13:01.175Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/time/viewMyTimesheet?startDate=2026-11-30",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-017": {
+      "status": "Passed",
+      "note": "У власному табелі після Save відображено 09:00 для понеділка. My Timesheet Timesheet Period Project Activity 30 Mon 1 Tue 2 Wed 3 Thu 4 Fri 5 Sat 6 Sun Total Apache Software Foundation - ASF - Phase 1 Bug Fixes 09:00 00:00 00:00 00:00 00:00 00:00 00:00 09:00 Total 09:00 00:00 00:00 00:00 00:00 00:00 00:00 09:00 Status: Not Submitted Edit Submit",
+      "start": "2026-11-30T15:13:01.727Z",
+      "end": "2026-11-30T15:13:08.606Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/time/viewMyTimesheet?startDate=2026-11-30",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-018": {
+      "status": "Passed",
+      "note": "Фід https://opensource-demo.orangehrmlive.com/web/index.php/recruitmentApply/jobs.rss повернув HTTP 200 і XML із точною назвою власної активної вакансії KpiCRmx3enhr6 Vacancy 18 qtmc. Окремої кнопки експорту не вимагає SRS.",
+      "start": "2026-11-30T15:13:09.157Z",
+      "end": "2026-11-30T15:13:14.205Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/addJobVacancy/15",
+      "file": "TC-018.png",
+      "extra": [
+        "TC-018-form.png",
+        "TC-018-rss-item.xml"
+      ],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-019": {
+      "status": "Passed",
+      "note": "Відкрито картку власного кандидата KpiC KpiCRmx3enhr6, email kpic.KpiCRmx3enhr6@example.invalid. Application Stage Name KpiC KpiCRmx3enhr6 Vacancy N/A Hiring Manager N/A Candidate Profile Edit Full Name Job Vacancy -- Sel",
+      "start": "2026-11-30T15:13:14.758Z",
+      "end": "2026-11-30T15:13:20.295Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/addCandidate/122",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-020": {
+      "status": "Passed",
+      "note": "Обидва незаповнені поля імені показали Required. Обов’язкове поле позначено *. Форма лишилася відкритою.",
+      "start": "2026-11-30T15:13:20.847Z",
+      "end": "2026-11-30T15:13:23.001Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/pim/addEmployee",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-021": {
+      "status": "Failed",
+      "bug": "BUG-010",
+      "note": "Username KpiCr3n5 (8 симв.). Довжина пароля 7; велика літера: так; спецсимвол: так. Після Save точний пошук повернув створений запис.",
+      "start": "2026-11-30T15:13:23.554Z",
+      "end": "2026-11-30T15:13:32.316Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/admin/viewSystemUsers",
+      "file": "TC-021.png",
+      "extra": [
+        "TC-021-input.png"
+      ],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-022": {
+      "status": "Failed",
+      "bug": "BUG-003",
+      "note": "Username KpiCrav1 (8 симв.). Довжина пароля 9; велика літера: ні; спецсимвол: ні. Після Save точний пошук повернув створений запис.",
+      "start": "2026-11-30T15:13:32.874Z",
+      "end": "2026-11-30T15:13:41.927Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/admin/viewSystemUsers",
+      "file": null,
+      "extra": [
+        "TC-022-input.png"
+      ],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-023": {
+      "status": "Passed",
+      "note": "Фід https://opensource-demo.orangehrmlive.com/web/index.php/recruitmentApply/jobs.rss повернув HTTP 200 і XML із точною назвою власної активної вакансії KpiCRmx3enhr6 Vacancy 23 rjc7. Окремої кнопки експорту не вимагає SRS.",
+      "start": "2026-11-30T15:13:42.479Z",
+      "end": "2026-11-30T15:13:47.756Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/addJobVacancy/16",
+      "file": "TC-023.png",
+      "extra": [
+        "TC-023-form.png",
+        "TC-023-rss-item.xml"
+      ],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-024": {
+      "status": "Passed",
+      "note": "Username KpiCrmshaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa (40 симв.). Після Save точний пошук повернув створений запис.",
+      "start": "2026-11-30T15:13:48.309Z",
+      "end": "2026-11-30T15:13:56.699Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/admin/viewSystemUsers",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-025": {
+      "status": "Failed",
+      "bug": "BUG-002",
+      "note": "Username KpiC rtnr (9 симв.). Після Save точний пошук повернув створений запис.",
+      "start": "2026-11-30T15:13:57.251Z",
+      "end": "2026-11-30T15:14:05.767Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/admin/viewSystemUsers",
+      "file": "TC-025.png",
+      "extra": [
+        "TC-025-input.png"
+      ],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-026": {
+      "status": "Blocked",
+      "note": "S-20 не визначає контрольний інтервал неактивності. Пасивний таймер не запускався.",
+      "start": "2026-11-30T15:14:06.322Z",
+      "end": "2026-11-30T15:14:06.322Z",
+      "role": "Документальна звірка",
+      "url": null,
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-027": {
+      "status": "Passed",
+      "note": "Під To Date показано Required; форму залишено відкритою.",
+      "start": "2026-11-30T15:14:06.875Z",
+      "end": "2026-11-30T15:14:11.084Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/assignLeave",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-028": {
+      "status": "Passed",
+      "note": "Під Vacancy Name показано Required, Add Vacancy лишилася відкритою.",
+      "start": "2026-11-30T15:14:11.636Z",
+      "end": "2026-11-30T15:14:15.625Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/addJobVacancy",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-029": {
+      "status": "Passed",
+      "note": "Власна заявка 2026-10-12: Pending Approval → Rejected. 2026-12-10 KpiC KpiCRmx3enhr6 CAN - Bereavement 15.00 1.00 Rejected (1.00) KpiC R TC-029",
+      "start": "2026-11-30T15:14:16.177Z",
+      "end": "2026-11-30T15:14:32.365Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/viewMyLeaveList",
+      "file": "TC-029.png",
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-030": {
+      "status": "Blocked",
+      "note": "Новий користувач і спостерігач відсутні. U-20 не вимірювали.",
+      "start": "2026-11-30T15:14:32.921Z",
+      "end": "2026-11-30T15:14:32.921Z",
+      "role": "Документальна звірка",
+      "url": null,
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-031": {
+      "status": "Passed",
+      "note": "Username KpiCslmc (8 симв.). Довжина пароля 8; велика літера: так; спецсимвол: так. Після Save точний пошук повернув створений запис.",
+      "start": "2026-11-30T15:14:33.476Z",
+      "end": "2026-11-30T15:14:42.358Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/admin/viewSystemUsers",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-032": {
+      "status": "Passed",
+      "note": "Два повідомлення Required. Після натискання Login зареєстровано POST: 0.",
+      "start": "2026-11-30T15:14:42.912Z",
+      "end": "2026-11-30T15:14:46.210Z",
+      "role": "Без сесії",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-033": {
+      "status": "Passed",
+      "note": "Невалідний Email kpic-without-at заблоковано; Email Expected format: admin@example.com",
+      "start": "2026-11-30T15:14:46.778Z",
+      "end": "2026-11-30T15:14:48.202Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/addCandidate",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-034": {
+      "status": "Passed",
+      "note": "У фільтрах є Include. Employee Name, Employee Id, Employment Status, Include, Supervisor Name, Job Title, Sub Unit",
+      "start": "2026-11-30T15:14:48.755Z",
+      "end": "2026-11-30T15:14:50.137Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-035": {
+      "status": "Failed",
+      "bug": "BUG-013",
+      "note": "У режимі Edit Timesheet після введення 07:30 немає стовпця Total. Заголовки: Project Activity 30 Mon 1 Tue 2 Wed 3 Thu 4 Fri 5 Sat 6 Sun . Суму можна перевірити лише після Save.",
+      "start": "2026-11-30T15:14:50.689Z",
+      "end": "2026-11-30T15:14:53.270Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/time/editTimesheet/270",
+      "file": "TC-035.png",
+      "extra": [
+        "TC-035-edit.png"
+      ],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-036": {
+      "status": "Failed",
+      "bug": "BUG-014",
+      "note": "Success / Successfully Saved. Прямокутник сповіщення: {\"x\":12,\"y\":627,\"w\":400,\"cx\":212,\"cy\":662,\"vw\":1280,\"vh\":720}. Центр сповіщення зліва від центру екрана.",
+      "start": "2026-11-30T15:14:53.822Z",
+      "end": "2026-11-30T15:14:57.003Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/pim/addEmployee",
+      "file": "TC-036.png",
+      "extra": [
+        "TC-036-toast.png"
+      ],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-037": {
+      "status": "Passed",
+      "note": "Пошук Recruitment залишив відповідний пункт меню.",
+      "start": "2026-11-30T15:14:57.557Z",
+      "end": "2026-11-30T15:15:00.326Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-038": {
+      "status": "Passed",
+      "note": "Власний працівник, ліміт 2.50 дня. Діалог відкрився, підтвердження не натискали. × Confirm Leave Assignment Employee does not have sufficient leave balance for leave request. Click OK to confirm leave assignment. Cancel Ok",
+      "start": "2026-11-30T15:16:46.044Z",
+      "end": "2026-11-30T15:16:56.868Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/assignLeave",
+      "file": "TC-038-final.png",
+      "extra": [
+        "TC-038-final-form.png"
+      ],
+      "chrome": "158.0.8127.37",
+      "previousAttempt": "Blocked"
+    },
+    "TC-039": {
+      "status": "Failed",
+      "bug": "BUG-015",
+      "note": "Обов’язкові поля Username і Password не позначено зірочками. Позначених полів: 0.",
+      "start": "2026-11-30T15:15:06.054Z",
+      "end": "2026-11-30T15:15:08.193Z",
+      "role": "Без сесії",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+      "file": "TC-039.png",
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-040": {
+      "status": "Passed",
+      "note": "Власний запис Disabled отримав Account disabled.",
+      "start": "2026-11-30T15:15:08.753Z",
+      "end": "2026-11-30T15:15:20.488Z",
+      "role": "Власний Disabled ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-041": {
+      "status": "Passed",
+      "note": "Баланс у визначеному форматі. Leave Balance 0.00 Day(s)",
+      "start": "2026-11-30T15:15:21.045Z",
+      "end": "2026-11-30T15:15:22.450Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/applyLeave",
+      "file": "TC-041.png",
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-042": {
+      "status": "Failed",
+      "bug": "BUG-003",
+      "note": "Username KpiCto5b (8 симв.). Довжина пароля 9; велика літера: ні; спецсимвол: так. Після Save точний пошук повернув створений запис.",
+      "start": "2026-11-30T15:15:23.001Z",
+      "end": "2026-11-30T15:15:31.877Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/admin/viewSystemUsers",
+      "file": "TC-042.png",
+      "extra": [
+        "TC-042-input.png"
+      ],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-043": {
+      "status": "Failed",
+      "bug": "BUG-011",
+      "note": "Username KpiCtv2z (8 симв.). Довжина пароля 9; велика літера: так; спецсимвол: ні. Після Save точний пошук повернув створений запис.",
+      "start": "2026-11-30T15:15:32.430Z",
+      "end": "2026-11-30T15:15:41.427Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/admin/viewSystemUsers",
+      "file": null,
+      "extra": [
+        "TC-043-input.png"
+      ],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-044": {
+      "status": "Passed",
+      "note": "Біля Leave Balance показано Balance not sufficient. Після Apply заявку з контрольним коментарем не знайдено.",
+      "start": "2026-11-30T15:18:11.918Z",
+      "end": "2026-11-30T15:18:18.160Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/viewMyLeaveList",
+      "file": "TC-044-balance.png",
+      "extra": [
+        "TC-044-balance-warning.png"
+      ],
+      "chrome": "158.0.8127.37",
+      "previousAttempt": "Blocked"
+    },
+    "TC-045": {
+      "status": "Passed",
+      "note": "Редаговане поле Other Id не зберегло значення для ESS.",
+      "start": "2026-11-30T15:15:45.073Z",
+      "end": "2026-11-30T15:15:48.983Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/392",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-046": {
+      "status": "Passed",
+      "note": "Після збереження і reload очікуване обмеження спрацювало. Власне Middle Name не змінено.",
+      "start": "2026-11-30T15:15:49.535Z",
+      "end": "2026-11-30T15:15:52.226Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/392",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-047": {
+      "status": "Failed",
+      "bug": "BUG-016",
+      "note": "Власний ESS зберіг синтетичне фото. Після перезавантаження байти зображення збігаються. Success Successfully Updated ×",
+      "start": "2026-11-30T15:15:52.779Z",
+      "end": "2026-11-30T15:15:55.978Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPhotograph/empNumber/392",
+      "file": "TC-047.png",
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    "TC-048": {
+      "status": "Passed",
+      "note": "Після Logout повторний перехід до Dashboard повертає на Login.",
+      "start": "2026-11-30T15:15:56.531Z",
+      "end": "2026-11-30T15:15:58.791Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+      "file": "TC-048.png",
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    }
+  },
+  "attempts": [
+    {
+      "id": "TC-001",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "Dashboard відкрився; Admin, PIM, Leave, Time, Recruitment, My Info, Performance, Dashboard, Directory, Maintenance, Claim, Buzz. Password type=password, Forgot your password=true. Logout повернув до Login.",
+      "start": "2026-11-30T15:11:01.235Z",
+      "end": "2026-11-30T15:11:05.743Z",
+      "role": "Без сесії",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-002",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "Над формою Invalid credentials. URL /auth/login; F-20 виконано. Точний текст GUI-20 потребує рішення щодо суперечності.",
+      "start": "2026-11-30T15:11:06.312Z",
+      "end": "2026-11-30T15:11:10.443Z",
+      "role": "Без сесії",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-003",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "Username KpiC6 (5 симв.). Після Save точний пошук повернув створений запис.",
+      "start": "2026-11-30T15:11:11.002Z",
+      "end": "2026-11-30T15:11:19.486Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/admin/viewSystemUsers",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-004",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "Username Kc12 (4 симв.). Після Save форму залишено відкритою. Повідомлення: Should be at least 5 characters.",
+      "start": "2026-11-30T15:11:20.039Z",
+      "end": "2026-11-30T15:11:32.838Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/admin/saveSystemUser",
+      "file": "TC-004.png",
+      "extra": [
+        "TC-004-input.png"
+      ],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-005",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "Username KpiCoqndaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa (41 симв.). Після Save форму залишено відкритою. Повідомлення: Should not exceed 40 characters.",
+      "start": "2026-11-30T15:11:33.393Z",
+      "end": "2026-11-30T15:11:46.069Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/admin/saveSystemUser",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-006",
+      "attempt": 1,
+      "status": "Failed",
+      "bug": "BUG-002",
+      "note": "Username КпіС_p0tl (9 симв.). Після Save точний пошук повернув створений запис.",
+      "start": "2026-11-30T15:11:46.620Z",
+      "end": "2026-11-30T15:11:54.852Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/admin/viewSystemUsers",
+      "file": "TC-006.png",
+      "extra": [
+        "TC-006-input.png"
+      ],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-007",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "1280×720, масштаб 100%. Id / First (& Middle) Name / Last Name / Job Title / Employment Status / Sub Unit / Supervisor / Actions. усі стовпці вмістились. (206) Records Found",
+      "start": "2026-11-30T15:11:55.404Z",
+      "end": "2026-11-30T15:11:56.792Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-008",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "Створено KpiC KpiCRmx3enhr6Add869, ID x3ep94ewh. Відкрито Personal Details. Success Successfully Saved ×",
+      "start": "2026-11-30T15:11:57.345Z",
+      "end": "2026-11-30T15:12:02.863Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/400",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-009",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "Профіль KpiC KpiCRmx3enhr6; 10 вкладок: Personal Details, Contact Details, Emergency Contacts, Dependents, Immigration, Job, Salary, Report-to, Qualifications, Memberships",
+      "start": "2026-11-30T15:12:03.416Z",
+      "end": "2026-11-30T15:12:04.208Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/392",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-010",
+      "attempt": 1,
+      "status": "Blocked",
+      "note": "Власний запис за період пт–пн:",
+      "start": "2026-11-30T15:12:04.759Z",
+      "end": "2026-11-30T15:12:13.185Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/viewMyLeaveList",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-011",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "To Date 2026-08-12 раніше за From Date 2026-09-12: To Date To date should be after from date",
+      "start": "2026-11-30T15:12:13.738Z",
+      "end": "2026-11-30T15:12:18.154Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/applyLeave",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-012",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "Окрема власна заявка відображена з датою, типом та статусом. 2026-12-08 KpiC KpiCRmx3enhr6 CAN - Bereavement 15.00 1.00 Pending Approval (1.00) KpiC R TC-012 Cancel",
+      "start": "2026-11-30T15:12:18.706Z",
+      "end": "2026-11-30T15:12:26.880Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/viewMyLeaveList",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-013",
+      "attempt": 1,
+      "status": "Blocked",
+      "note": "Окрема заявка власного ESS на 2026-09-12 не досягла Pending Approval.",
+      "start": "2026-11-30T15:12:27.432Z",
+      "end": "2026-11-30T15:12:35.663Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/viewMyLeaveList",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-014",
+      "attempt": 1,
+      "status": "Blocked",
+      "note": "Не підтверджено Scheduled.",
+      "start": "2026-11-30T15:12:36.216Z",
+      "end": "2026-11-30T15:12:43.441Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/viewMyLeaveList",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-015",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "Власному тестовому працівникові KpiCRmx3enhr6Bare призначено 2.50 дня. Тип CAN - Bereavement. Перевірено запис у списку.",
+      "start": "2026-11-30T15:12:43.993Z",
+      "end": "2026-11-30T15:12:51.550Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/viewLeaveEntitlements?empNumber=393&leaveTypeId=8&startDate=2026-01-01&endDate=2026-12-31",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-016",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "У власному табелі після Save відображено 08:00 для понеділка. My Timesheet Timesheet Period Project Activity 30 Mon 1 Tue 2 Wed 3 Thu 4 Fri 5 Sat 6 Sun Total Apache Software Foundation - ASF - Phase 1 Bug Fixes 08:00 00:00 00:00 00:00 00:00 00:00 00:00 08:00 Total 08:00 00:00 00:00 00:00 00:00 00:00 00:00 08:00 Status: Not Submitted Edit Submit",
+      "start": "2026-11-30T15:12:52.103Z",
+      "end": "2026-11-30T15:13:01.175Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/time/viewMyTimesheet?startDate=2026-11-30",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-017",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "У власному табелі після Save відображено 09:00 для понеділка. My Timesheet Timesheet Period Project Activity 30 Mon 1 Tue 2 Wed 3 Thu 4 Fri 5 Sat 6 Sun Total Apache Software Foundation - ASF - Phase 1 Bug Fixes 09:00 00:00 00:00 00:00 00:00 00:00 00:00 09:00 Total 09:00 00:00 00:00 00:00 00:00 00:00 00:00 09:00 Status: Not Submitted Edit Submit",
+      "start": "2026-11-30T15:13:01.727Z",
+      "end": "2026-11-30T15:13:08.606Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/time/viewMyTimesheet?startDate=2026-11-30",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-018",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "Фід https://opensource-demo.orangehrmlive.com/web/index.php/recruitmentApply/jobs.rss повернув HTTP 200 і XML із точною назвою власної активної вакансії KpiCRmx3enhr6 Vacancy 18 qtmc. Окремої кнопки експорту не вимагає SRS.",
+      "start": "2026-11-30T15:13:09.157Z",
+      "end": "2026-11-30T15:13:14.205Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/addJobVacancy/15",
+      "file": "TC-018.png",
+      "extra": [
+        "TC-018-form.png",
+        "TC-018-rss-item.xml"
+      ],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-019",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "Відкрито картку власного кандидата KpiC KpiCRmx3enhr6, email kpic.KpiCRmx3enhr6@example.invalid. Application Stage Name KpiC KpiCRmx3enhr6 Vacancy N/A Hiring Manager N/A Candidate Profile Edit Full Name Job Vacancy -- Sel",
+      "start": "2026-11-30T15:13:14.758Z",
+      "end": "2026-11-30T15:13:20.295Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/addCandidate/122",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-020",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "Обидва незаповнені поля імені показали Required. Обов’язкове поле позначено *. Форма лишилася відкритою.",
+      "start": "2026-11-30T15:13:20.847Z",
+      "end": "2026-11-30T15:13:23.001Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/pim/addEmployee",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-021",
+      "attempt": 1,
+      "status": "Failed",
+      "bug": "BUG-010",
+      "note": "Username KpiCr3n5 (8 симв.). Довжина пароля 7; велика літера: так; спецсимвол: так. Після Save точний пошук повернув створений запис.",
+      "start": "2026-11-30T15:13:23.554Z",
+      "end": "2026-11-30T15:13:32.316Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/admin/viewSystemUsers",
+      "file": "TC-021.png",
+      "extra": [
+        "TC-021-input.png"
+      ],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-022",
+      "attempt": 1,
+      "status": "Failed",
+      "bug": "BUG-003",
+      "note": "Username KpiCrav1 (8 симв.). Довжина пароля 9; велика літера: ні; спецсимвол: ні. Після Save точний пошук повернув створений запис.",
+      "start": "2026-11-30T15:13:32.874Z",
+      "end": "2026-11-30T15:13:41.927Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/admin/viewSystemUsers",
+      "file": null,
+      "extra": [
+        "TC-022-input.png"
+      ],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-023",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "Фід https://opensource-demo.orangehrmlive.com/web/index.php/recruitmentApply/jobs.rss повернув HTTP 200 і XML із точною назвою власної активної вакансії KpiCRmx3enhr6 Vacancy 23 rjc7. Окремої кнопки експорту не вимагає SRS.",
+      "start": "2026-11-30T15:13:42.479Z",
+      "end": "2026-11-30T15:13:47.756Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/addJobVacancy/16",
+      "file": "TC-023.png",
+      "extra": [
+        "TC-023-form.png",
+        "TC-023-rss-item.xml"
+      ],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-024",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "Username KpiCrmshaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa (40 симв.). Після Save точний пошук повернув створений запис.",
+      "start": "2026-11-30T15:13:48.309Z",
+      "end": "2026-11-30T15:13:56.699Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/admin/viewSystemUsers",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-025",
+      "attempt": 1,
+      "status": "Failed",
+      "bug": "BUG-002",
+      "note": "Username KpiC rtnr (9 симв.). Після Save точний пошук повернув створений запис.",
+      "start": "2026-11-30T15:13:57.251Z",
+      "end": "2026-11-30T15:14:05.767Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/admin/viewSystemUsers",
+      "file": "TC-025.png",
+      "extra": [
+        "TC-025-input.png"
+      ],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-026",
+      "attempt": 1,
+      "status": "Blocked",
+      "note": "S-20 не визначає контрольний інтервал неактивності. Пасивний таймер не запускався.",
+      "start": "2026-11-30T15:14:06.322Z",
+      "end": "2026-11-30T15:14:06.322Z",
+      "role": "Документальна звірка",
+      "url": null,
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-027",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "Під To Date показано Required; форму залишено відкритою.",
+      "start": "2026-11-30T15:14:06.875Z",
+      "end": "2026-11-30T15:14:11.084Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/assignLeave",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-028",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "Під Vacancy Name показано Required, Add Vacancy лишилася відкритою.",
+      "start": "2026-11-30T15:14:11.636Z",
+      "end": "2026-11-30T15:14:15.625Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/addJobVacancy",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-029",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "Власна заявка 2026-10-12: Pending Approval → Rejected. 2026-12-10 KpiC KpiCRmx3enhr6 CAN - Bereavement 15.00 1.00 Rejected (1.00) KpiC R TC-029",
+      "start": "2026-11-30T15:14:16.177Z",
+      "end": "2026-11-30T15:14:32.365Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/viewMyLeaveList",
+      "file": "TC-029.png",
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-030",
+      "attempt": 1,
+      "status": "Blocked",
+      "note": "Новий користувач і спостерігач відсутні. U-20 не вимірювали.",
+      "start": "2026-11-30T15:14:32.921Z",
+      "end": "2026-11-30T15:14:32.921Z",
+      "role": "Документальна звірка",
+      "url": null,
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-031",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "Username KpiCslmc (8 симв.). Довжина пароля 8; велика літера: так; спецсимвол: так. Після Save точний пошук повернув створений запис.",
+      "start": "2026-11-30T15:14:33.476Z",
+      "end": "2026-11-30T15:14:42.358Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/admin/viewSystemUsers",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-032",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "Два повідомлення Required. Після натискання Login зареєстровано POST: 0.",
+      "start": "2026-11-30T15:14:42.912Z",
+      "end": "2026-11-30T15:14:46.210Z",
+      "role": "Без сесії",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-033",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "Невалідний Email kpic-without-at заблоковано; Email Expected format: admin@example.com",
+      "start": "2026-11-30T15:14:46.778Z",
+      "end": "2026-11-30T15:14:48.202Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/addCandidate",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-034",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "У фільтрах є Include. Employee Name, Employee Id, Employment Status, Include, Supervisor Name, Job Title, Sub Unit",
+      "start": "2026-11-30T15:14:48.755Z",
+      "end": "2026-11-30T15:14:50.137Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-035",
+      "attempt": 1,
+      "status": "Failed",
+      "bug": "BUG-013",
+      "note": "У режимі Edit Timesheet після введення 07:30 немає стовпця Total. Заголовки: Project Activity 30 Mon 1 Tue 2 Wed 3 Thu 4 Fri 5 Sat 6 Sun . Суму можна перевірити лише після Save.",
+      "start": "2026-11-30T15:14:50.689Z",
+      "end": "2026-11-30T15:14:53.270Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/time/editTimesheet/270",
+      "file": "TC-035.png",
+      "extra": [
+        "TC-035-edit.png"
+      ],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-036",
+      "attempt": 1,
+      "status": "Failed",
+      "bug": "BUG-014",
+      "note": "Success / Successfully Saved. Прямокутник сповіщення: {\"x\":12,\"y\":627,\"w\":400,\"cx\":212,\"cy\":662,\"vw\":1280,\"vh\":720}. Центр сповіщення зліва від центру екрана.",
+      "start": "2026-11-30T15:14:53.822Z",
+      "end": "2026-11-30T15:14:57.003Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/pim/addEmployee",
+      "file": "TC-036.png",
+      "extra": [
+        "TC-036-toast.png"
+      ],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-037",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "Пошук Recruitment залишив відповідний пункт меню.",
+      "start": "2026-11-30T15:14:57.557Z",
+      "end": "2026-11-30T15:15:00.326Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-038",
+      "attempt": 1,
+      "status": "Blocked",
+      "note": "Не завершено крок через Поле From Date не зберегло дату 2026-14-12. Assign Leave Employee Name Leave Type CAN - Bereavement Leave Balance 2.50 Day(s) From Date To Date Duration Full Day Comments * Required Assign",
+      "start": "2026-11-30T15:15:00.878Z",
+      "end": "2026-11-30T15:15:05.500Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/assignLeave",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-039",
+      "attempt": 1,
+      "status": "Failed",
+      "bug": "BUG-015",
+      "note": "Обов’язкові поля Username і Password не позначено зірочками. Позначених полів: 0.",
+      "start": "2026-11-30T15:15:06.054Z",
+      "end": "2026-11-30T15:15:08.193Z",
+      "role": "Без сесії",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+      "file": "TC-039.png",
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-040",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "Власний запис Disabled отримав Account disabled.",
+      "start": "2026-11-30T15:15:08.753Z",
+      "end": "2026-11-30T15:15:20.488Z",
+      "role": "Власний Disabled ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-041",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "Баланс у визначеному форматі. Leave Balance 0.00 Day(s)",
+      "start": "2026-11-30T15:15:21.045Z",
+      "end": "2026-11-30T15:15:22.450Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/applyLeave",
+      "file": "TC-041.png",
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-042",
+      "attempt": 1,
+      "status": "Failed",
+      "bug": "BUG-003",
+      "note": "Username KpiCto5b (8 симв.). Довжина пароля 9; велика літера: ні; спецсимвол: так. Після Save точний пошук повернув створений запис.",
+      "start": "2026-11-30T15:15:23.001Z",
+      "end": "2026-11-30T15:15:31.877Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/admin/viewSystemUsers",
+      "file": "TC-042.png",
+      "extra": [
+        "TC-042-input.png"
+      ],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-043",
+      "attempt": 1,
+      "status": "Failed",
+      "bug": "BUG-011",
+      "note": "Username KpiCtv2z (8 симв.). Довжина пароля 9; велика літера: так; спецсимвол: ні. Після Save точний пошук повернув створений запис.",
+      "start": "2026-11-30T15:15:32.430Z",
+      "end": "2026-11-30T15:15:41.427Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/admin/viewSystemUsers",
+      "file": null,
+      "extra": [
+        "TC-043-input.png"
+      ],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-044",
+      "attempt": 1,
+      "status": "Blocked",
+      "note": "Не завершено крок через Поле From Date не зберегло дату 2026-14-12. Apply Leave Leave Type CAN - Bereavement Leave Balance 15.00 Day(s) From Date To Date Duration Full Day Comments * Required Apply",
+      "start": "2026-11-30T15:15:41.981Z",
+      "end": "2026-11-30T15:15:44.518Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/applyLeave",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-045",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "Редаговане поле Other Id не зберегло значення для ESS.",
+      "start": "2026-11-30T15:15:45.073Z",
+      "end": "2026-11-30T15:15:48.983Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/392",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-046",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "Після збереження і reload очікуване обмеження спрацювало. Власне Middle Name не змінено.",
+      "start": "2026-11-30T15:15:49.535Z",
+      "end": "2026-11-30T15:15:52.226Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/392",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-047",
+      "attempt": 1,
+      "status": "Failed",
+      "bug": "BUG-016",
+      "note": "Власний ESS зберіг синтетичне фото. Після перезавантаження байти зображення збігаються. Success Successfully Updated ×",
+      "start": "2026-11-30T15:15:52.779Z",
+      "end": "2026-11-30T15:15:55.978Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPhotograph/empNumber/392",
+      "file": "TC-047.png",
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-048",
+      "attempt": 1,
+      "status": "Passed",
+      "note": "Після Logout повторний перехід до Dashboard повертає на Login.",
+      "start": "2026-11-30T15:15:56.531Z",
+      "end": "2026-11-30T15:15:58.791Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+      "file": "TC-048.png",
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-010",
+      "attempt": 2,
+      "status": "Passed",
+      "note": "Власна заявка 04–07.12, Pending Approval, 2.00 дні. 2026-04-12 to 2026-07-12 KpiC KpiCTmx3eryjs CAN - Bereavement 14.00 2.00 Pending Approval (2.00) KpiC repeat TC-010 Cancel",
+      "start": "2026-11-30T15:14:31.671Z",
+      "end": "2026-11-30T15:14:38.100Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/viewMyLeaveList",
+      "file": "TC-010-repeat.png",
+      "extra": [
+        "TC-010-repeat-form.png"
+      ],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-013",
+      "attempt": 2,
+      "status": "Blocked",
+      "note": "locator.waitFor: Error: strict mode violation: locator('.oxd-table-row').filter({ hasText: 'KpiCTmx3eryjs' }).filter({ hasText: 'Pending Approval' }).getByRole('button', { name: 'Approve', exact: true }) resolved to 2 elements:",
+      "start": "2026-11-30T15:14:38.103Z",
+      "end": "2026-11-30T15:14:47.522Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/viewLeaveList",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-014",
+      "attempt": 2,
+      "status": "Passed",
+      "note": "Власне призначення на 11.12 має Scheduled. 2026-11-12 KpiC KpiCTmx3eryjs CAN - Bereavement 12.00 1.00 Scheduled (1.00) KpiC repeat TC-014 Cancel",
+      "start": "2026-11-30T15:14:47.523Z",
+      "end": "2026-11-30T15:14:55.219Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/viewMyLeaveList",
+      "file": "TC-014-repeat.png",
+      "extra": [
+        "TC-014-repeat-form.png"
+      ],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-029",
+      "attempt": 2,
+      "status": "Blocked",
+      "note": "locator.waitFor: Error: strict mode violation: locator('.oxd-table-row').filter({ hasText: 'KpiCTmx3eryjs' }).filter({ hasText: 'Pending Approval' }).getByRole('button', { name: 'Reject', exact: true }) resolved to 3 elements:",
+      "start": "2026-11-30T15:14:55.220Z",
+      "end": "2026-11-30T15:15:07.382Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/viewLeaveList",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-013",
+      "attempt": 3,
+      "status": "Passed",
+      "note": "Власна заявка Pending Approval → Scheduled. 2026-09-12 KpiC KpiCTmx3eryjs CAN - Bereavement 11.00 1.00 Scheduled (1.00) KpiC repeat TC-013 Cancel",
+      "start": "2026-11-30T15:16:13.884Z",
+      "end": "2026-11-30T15:16:30.158Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/viewMyLeaveList",
+      "file": "TC-013-final.png",
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-029",
+      "attempt": 3,
+      "status": "Passed",
+      "note": "Власна заявка Pending Approval → Rejected. 2026-10-12 KpiC KpiCTmx3eryjs CAN - Bereavement 12.00 1.00 Rejected (1.00) KpiC repeat TC-029",
+      "start": "2026-11-30T15:16:30.160Z",
+      "end": "2026-11-30T15:16:46.043Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/viewMyLeaveList",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-038",
+      "attempt": 3,
+      "status": "Passed",
+      "note": "Власний працівник, ліміт 2.50 дня. Діалог відкрився, підтвердження не натискали. × Confirm Leave Assignment Employee does not have sufficient leave balance for leave request. Click OK to confirm leave assignment. Cancel Ok",
+      "start": "2026-11-30T15:16:46.044Z",
+      "end": "2026-11-30T15:16:56.868Z",
+      "role": "Admin",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/assignLeave",
+      "file": "TC-038-final.png",
+      "extra": [
+        "TC-038-final-form.png"
+      ],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-044",
+      "attempt": 3,
+      "status": "Blocked",
+      "note": "locator.waitFor: Timeout 8500ms exceeded.",
+      "start": "2026-11-30T15:16:56.869Z",
+      "end": "2026-11-30T15:17:07.364Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/applyLeave",
+      "file": null,
+      "extra": [],
+      "chrome": "158.0.8127.37"
+    },
+    {
+      "id": "TC-044",
+      "attempt": 4,
+      "status": "Passed",
+      "note": "Біля Leave Balance показано Balance not sufficient. Після Apply заявку з контрольним коментарем не знайдено.",
+      "start": "2026-11-30T15:18:11.918Z",
+      "end": "2026-11-30T15:18:18.160Z",
+      "role": "ESS",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/viewMyLeaveList",
+      "file": "TC-044-balance.png",
+      "extra": [
+        "TC-044-balance-warning.png"
+      ],
+      "chrome": "158.0.8127.37"
+    }
+  ]
+}
