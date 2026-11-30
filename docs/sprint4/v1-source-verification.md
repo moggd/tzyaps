@@ -11,3 +11,7 @@ SHA-256 архіву С4: `3318f380c8a9c00a28fba1bd7ad0bcd2b0464be66965937ff87b1
 | EmployeeValidator.java | `078e2bec97ea581a00ece078b79731b2ae675fe62b0cb39bce51b83738fa852a` |
 | LeaveCalculator.java | `a2b2da260e8f409cb2225b534f84957973dda61c313e6b7c9d9bb09b23ad575e` |
 | PayrollCalculator.java | `041b83f398b08356b65706185523d6374ca12bfe153f77f3fbf4651271acae34` |
+
+## Перевірка чистого клону
+
+30.11.2026 окремий локальний клон `b446d17` без `_materials` і без підготовленого модуля зібрав оригінальний код на JDK 17. Команда `mvn -o -Dmaven.repo.local=<кеш залежностей> test` використала лише закешовані залежності Maven. Surefire запустив 95 перевірок. Усі 95 ID та значення повідомлень збіглися зі збереженим підсумковим XML v1, включно з 21 падінням. [Журнал чистої збірки](v1-clean-clone.log).
