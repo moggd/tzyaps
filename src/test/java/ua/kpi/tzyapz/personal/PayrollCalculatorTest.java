@@ -14,16 +14,14 @@ class PayrollCalculatorTest {
     @ParameterizedTest
     @CsvSource({"0,0.00", "0.01,0.01", "0.50,0.39", "10000,7700.00", "12345.67,9506.17",
                 "9999999.99,7699999.99", "10000000.00,7700000.00"})
-    void deductsBothTaxesFromGross(BigDecimal gross, BigDecimal expected) {
-        assertEquals(expected, payroll.net(gross));    // MOD-003: відтворюється на модулі v1.
+    // MOD-003: відтворюється на модулі v1.
     void deductsBothTaxesFromGross(BigDecimal gross, BigDecimal expected) {
         assertEquals(expected, payroll.net(gross));
     }
 
     @DisplayName("BL-50 · Межа 10 000 000,00 у редакції SRS 1.1")
     @Test
-    void rejectsGrossAboveLimit() {
-        assertThrows(IllegalArgumentException.class, () -> payroll.net(new BigDecimal("10000000.01")));    // MOD-007: відтворюється на модулі v1.
+    // MOD-007: відтворюється на модулі v1.
     void rejectsGrossAboveLimit() {
         assertThrows(IllegalArgumentException.class, () -> payroll.net(new BigDecimal("10000000.01")));
     }
@@ -40,8 +38,7 @@ class PayrollCalculatorTest {
     @DisplayName("BL-60 · Оклад поділено на 168, ставку округлено HALF_UP")
     @ParameterizedTest
     @CsvSource({"0,0.00", "0.83,0.00", "0.84,0.01", "0.85,0.01", "10000,59.52", "25000,148.81"})
-    void roundsHourlyRate(BigDecimal monthly, BigDecimal expected) {
-        assertEquals(expected, payroll.hourlyRate(monthly));    // MOD-004: відтворюється на модулі v1.
+    // MOD-004: відтворюється на модулі v1.
     void roundsHourlyRate(BigDecimal monthly, BigDecimal expected) {
         assertEquals(expected, payroll.hourlyRate(monthly));
     }

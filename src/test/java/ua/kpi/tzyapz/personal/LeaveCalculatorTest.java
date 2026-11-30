@@ -14,8 +14,7 @@ class LeaveCalculatorTest {
     @DisplayName("BL-10 · Два дні за місяць у межах річної стелі")
     @ParameterizedTest
     @CsvSource({"0,0", "1,2", "5,10", "11,22", "12,24", "13,24"})
-    void accrualCapsAtTwentyFour(int months, int expected) {
-        assertEquals(expected, leave.accrued(months));    // MOD-001: відтворюється на модулі v1.
+    // MOD-001: відтворюється на модулі v1.
     void accrualCapsAtTwentyFour(int months, int expected) {
         assertEquals(expected, leave.accrued(months));
     }
@@ -42,8 +41,7 @@ class LeaveCalculatorTest {
     @DisplayName("BL-30 · Обидві межі включно, вихідні виключено")
     @ParameterizedTest
     @CsvSource({"0,0,1", "0,4,5", "4,7,2", "5,6,0", "6,6,0"})
-    void countsWeekdaysInclusively(int start, int end, int expected) {
-        assertEquals(expected, leave.durationDays(monday.plusDays(start), monday.plusDays(end)));    // MOD-002: відтворюється на модулі v1.
+    // MOD-002: відтворюється на модулі v1.
     void countsWeekdaysInclusively(int start, int end, int expected) {
         assertEquals(expected, leave.durationDays(monday.plusDays(start), monday.plusDays(end)));
     }
