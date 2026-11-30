@@ -119,52 +119,6 @@
             ]
           ],
           "value": ""
-        },
-        {
-          "command": "click",
-          "target": "css=[data-v-10d463b7]",
-          "value": "",
-          "insertBeforeLastCommand": false,
-          "frameLocation": "root",
-          "winHandleId": "root",
-          "id": "dfb5bc08-c814-49f2-8efb-53be0f94f749",
-          "targets": [
-            [
-              "css=[data-v-10d463b7]",
-              "css:data-attr"
-            ],
-            [
-              "css=.oxd-button",
-              "css:finder"
-            ],
-            [
-              "xpath=(//button[@type='submit' and text()=' Login '])[1]",
-              "xpath:attributes"
-            ],
-            [
-              "xpath=(//div[@id='app']/div/div/div/div/div[2]/div[2]/form/div[3]/button)[1]",
-              "xpath:idRelative"
-            ],
-            [
-              "xpath=//button[contains(.,'Login')]",
-              "xpath:innerText"
-            ]
-          ]
-        },
-        {
-          "command": "runScript",
-          "target": "window.scrollTo(0,209.5)",
-          "value": "",
-          "insertBeforeLastCommand": false,
-          "frameLocation": "root",
-          "winHandleId": "root",
-          "id": "e576d057-83a4-4832-b30b-6505529b6964",
-          "targets": [
-            [
-              "window.scrollTo(0,209.5)",
-              ""
-            ]
-          ]
         }
       ]
     }
