@@ -1,0 +1,119 @@
+{
+  "case": "TC-026",
+  "criterion": "S-20 (threshold unspecified)",
+  "sampleSeconds": 720,
+  "status": "Blocked",
+  "events": [
+    {
+      "event": "start",
+      "time": "2026-11-29T23:35:17.628Z",
+      "browser": "Chrome 158.0.8127.37",
+      "os": "27.2.0"
+    },
+    {
+      "event": "initial-fixture-unavailable",
+      "time": "2026-11-29T23:35:40.666Z",
+      "context": "Idle",
+      "error": "TimeoutError"
+    },
+    {
+      "event": "initial-fixture-unavailable",
+      "time": "2026-11-29T23:36:06.264Z",
+      "context": "Active",
+      "error": "TimeoutError"
+    },
+    {
+      "event": "active-control",
+      "time": "2026-11-29T23:36:16.957Z",
+      "target": "dashboard/index",
+      "route": "dashboard/index",
+      "http": 200,
+      "authorized": true
+    },
+    {
+      "event": "idle-begins",
+      "time": "2026-11-29T23:36:18.900Z",
+      "route": "dashboard/index",
+      "http": 200,
+      "separateAccounts": true,
+      "targetSeconds": 720
+    },
+    {
+      "event": "active-control",
+      "time": "2026-11-29T23:37:50.010Z",
+      "target": "pim/viewMyDetails",
+      "route": "pim/viewPersonalDetails/empNumber/[fixture]",
+      "http": 200,
+      "authorized": true
+    },
+    {
+      "event": "active-control",
+      "time": "2026-11-29T23:39:21.896Z",
+      "target": "dashboard/index",
+      "route": "dashboard/index",
+      "http": 200,
+      "authorized": true
+    },
+    {
+      "event": "active-control",
+      "time": "2026-11-29T23:40:50.308Z",
+      "target": "pim/viewMyDetails",
+      "route": "pim/viewPersonalDetails/empNumber/[fixture]",
+      "http": 200,
+      "authorized": true
+    },
+    {
+      "event": "active-control",
+      "time": "2026-11-29T23:42:19.792Z",
+      "target": "dashboard/index",
+      "route": "dashboard/index",
+      "http": 200,
+      "authorized": true
+    },
+    {
+      "event": "active-control",
+      "time": "2026-11-29T23:43:50.305Z",
+      "target": "pim/viewMyDetails",
+      "route": "pim/viewPersonalDetails/empNumber/[fixture]",
+      "http": 200,
+      "authorized": true
+    },
+    {
+      "event": "active-control",
+      "time": "2026-11-29T23:45:19.624Z",
+      "target": "dashboard/index",
+      "route": "dashboard/index",
+      "http": 200,
+      "authorized": true
+    },
+    {
+      "event": "active-control",
+      "time": "2026-11-29T23:50:42.393Z",
+      "target": "pim/viewMyDetails",
+      "route": "pim/viewPersonalDetails/empNumber/[fixture]",
+      "http": 200,
+      "authorized": true
+    },
+    {
+      "event": "active-control",
+      "time": "2026-11-29T23:51:15.509Z",
+      "target": "dashboard/index",
+      "route": "dashboard/index",
+      "authorized": false,
+      "error": "TimeoutError"
+    },
+    {
+      "event": "idle-observation-unavailable",
+      "time": "2026-11-29T23:51:15.510Z",
+      "idleSeconds": 863.5,
+      "route": "dashboard/index",
+      "error": "TimeoutError"
+    },
+    {
+      "event": "finish",
+      "time": "2026-11-29T23:51:15.573Z",
+      "status": "Blocked"
+    }
+  ],
+  "browser": "Chrome 158.0.8127.37"
+}
