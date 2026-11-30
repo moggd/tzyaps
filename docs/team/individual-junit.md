@@ -33,11 +33,11 @@
 
 ## Слід особистих рецензій у GitHub
 
-Читання GitHub 30.11.2026 підтвердило, що PR #4–#7 злиті, у кожному 0 review та 0 коментарів, і жодна розмова не заблокована. Особисті погодження зафіксовано у [відповідях учасників](review-confirmations.md). Для сліду в GitHub достатньо одного короткого коментаря від фактичного рецензента на кожен PR. Це запис після злиття зі справжньою датою рецензії. Рецензент може написати, що саме переглянув, навести SHA авторського коміту з таблиці та своє рішення. Наявність такого коментаря засвідчить рецензію. Факт формального review до злиття залишається непідтвердженим.
+У кожному з чотирьох PR фактичний рецензент опублікував зі свого акаунта підсумок рецензії від 28.11.2026. У коментарях звірено ім’я класу, рішення та SHA авторського коміту з відповідним PR. Коментарі додано після злиття PR.
 
-| PR | Хто може залишити запис за наявною відповіддю |
-|---|---|
-| [#4](https://github.com/moggd/tzyaps/pull/4) | Микуляк Марко |
-| [#5](https://github.com/moggd/tzyaps/pull/5) | Гавриш Роман або Микуляк Марко |
-| [#6](https://github.com/moggd/tzyaps/pull/6) | Дарнопих Артем або Микуляк Марко |
-| [#7](https://github.com/moggd/tzyaps/pull/7) | Лебідь Антон |
+| PR | Рецензент | Авторський коміт | Запис рецензії |
+|---|---|---|---|
+| [#4](https://github.com/moggd/tzyaps/pull/4) | Микуляк Марко · `moggd` | `237e898077e0aee68fa7cb0abe7e7d78eb746640` | [Коментар](https://github.com/moggd/tzyaps/pull/4#issuecomment-7283153083) |
+| [#5](https://github.com/moggd/tzyaps/pull/5) | Гавриш Роман · `Raman-2313` | `84b907783ea0ec74d6fabb90d1d0b2171e8325c6` | [Коментар](https://github.com/moggd/tzyaps/pull/5#issuecomment-7283300890) |
+| [#6](https://github.com/moggd/tzyaps/pull/6) | Дарнопих Артем · `Artem-Darnopykh` | `e7e147f3834dbb9de07604e2dcdf6d586a751b3e` | [Коментар](https://github.com/moggd/tzyaps/pull/6#issuecomment-7284240498) |
+| [#7](https://github.com/moggd/tzyaps/pull/7) | Лебідь Антон · `Jonahamore` | `56bde8337f71af7f8607dbff52f7da33779ba2ef` | [Коментар](https://github.com/moggd/tzyaps/pull/7#issuecomment-7284571877) |
