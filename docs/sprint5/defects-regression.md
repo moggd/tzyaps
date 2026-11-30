@@ -7,10 +7,10 @@
 | MOD-001 [#15](https://github.com/moggd/tzyaps/issues/15) | BL-10 | Closed (verified) | Для 13 місяців v2 повернув 24. |
 | MOD-002 [#16](https://github.com/moggd/tzyaps/issues/16) | BL-30 | Closed (verified) | Усі 6 інтервалів пройшли, включно з кінцевим робочим днем. |
 | MOD-003 [#17](https://github.com/moggd/tzyaps/issues/17) | BL-50 | Closed (verified) | Усі 8 наборів net пройшли, обидва відрахування від gross. |
-| MOD-004 [#18](https://github.com/moggd/tzyaps/issues/18) | BL-60 | Reopened · GitHub Open до оновлення мітки | Для 25 000 v2 повернув 148,80 замість 148,81. Також відхиляються два набори навколо межі округлення, рівно 0,055 грн ставки й розрахунок понаднормових із помилково округленою ставкою. |
+| MOD-004 [#18](https://github.com/moggd/tzyaps/issues/18) | BL-60 | Reopened · GitHub Open із `status:reopened` | Для 25 000 v2 повернув 148,80 замість 148,81. Також відхиляються два набори навколо межі округлення, рівно 0,055 грн ставки й розрахунок понаднормових із помилково округленою ставкою. |
 | MOD-005 [#19](https://github.com/moggd/tzyaps/issues/19) | BL-80 | Closed (verified) | Введення 9 цифр відхилено. Усі 6 варіантів РНОКПП пройшли. |
-| MOD-006 [#20](https://github.com/moggd/tzyaps/issues/20) | BL-80 | Reopened · GitHub Open до оновлення мітки | За день до 16-річчя v2 повернув true. |
-| MOD-007 [#21](https://github.com/moggd/tzyaps/issues/21) | BL-50 | Reopened · GitHub Open до оновлення мітки | Для 10 000 000,01 v2 не згенерував винятку. |
+| MOD-006 [#20](https://github.com/moggd/tzyaps/issues/20) | BL-80 | Reopened · GitHub Open із `status:reopened` | За день до 16-річчя v2 повернув true. |
+| MOD-007 [#21](https://github.com/moggd/tzyaps/issues/21) | BL-50 | Reopened · GitHub Open із `status:reopened` | Для 10 000 000,01 v2 не згенерував винятку. |
 
 ## MOD-008 · BL-40 · заявка на весь доступний баланс
 

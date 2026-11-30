@@ -1,37 +1,37 @@
 # Реєстр дефектів у GitHub
 
-30.11.2026 оновлено дві наявні картки й створено 15 нових після звірки відкритих і закритих Issues. Докази у картках посилаються на контрольний SHA 2b79c9fc29684bba47cdef53cd824d775760975a. Стан після синхронізації — 13 Open, 4 Closed.
+У трекері 17 карток. Синхронізація після повтору 30.11.2026 додала результати й рецензії. Фактичні стани збережено: 13 Open і 4 Closed. Активні MOD-004/006/007 мають мітку `status:reopened`.
 
 ## Опубліковані картки
 
-| Локальний ID | GitHub | Стан |
-|---|---|---|
-| BUG-001 | [#2](https://github.com/moggd/tzyaps/issues/2) | Open |
-| BUG-002 | [#1](https://github.com/moggd/tzyaps/issues/1) | Open |
-| BUG-003 | [#8](https://github.com/moggd/tzyaps/issues/8) | Open |
-| BUG-010 | [#9](https://github.com/moggd/tzyaps/issues/9) | Open |
-| BUG-011 | [#10](https://github.com/moggd/tzyaps/issues/10) | Open |
-| BUG-013 | [#11](https://github.com/moggd/tzyaps/issues/11) | Open |
-| BUG-014 | [#12](https://github.com/moggd/tzyaps/issues/12) | Open |
-| BUG-015 | [#13](https://github.com/moggd/tzyaps/issues/13) | Open |
-| BUG-016 | [#14](https://github.com/moggd/tzyaps/issues/14) | Open |
-| MOD-001 | [#15](https://github.com/moggd/tzyaps/issues/15) | Closed |
-| MOD-002 | [#16](https://github.com/moggd/tzyaps/issues/16) | Closed |
-| MOD-003 | [#17](https://github.com/moggd/tzyaps/issues/17) | Closed |
-| MOD-004 | [#18](https://github.com/moggd/tzyaps/issues/18) | Open |
-| MOD-005 | [#19](https://github.com/moggd/tzyaps/issues/19) | Closed |
-| MOD-006 | [#20](https://github.com/moggd/tzyaps/issues/20) | Open |
-| MOD-007 | [#21](https://github.com/moggd/tzyaps/issues/21) | Open |
-| MOD-008 | [#22](https://github.com/moggd/tzyaps/issues/22) | Open |
+| Локальний ID | GitHub | Стан | Доказ синхронізації |
+|---|---|---|---|
+| BUG-001 | [#2](https://github.com/moggd/tzyaps/issues/2) | Open | [Коментар](https://github.com/moggd/tzyaps/issues/2#issuecomment-7284938039) |
+| BUG-002 | [#1](https://github.com/moggd/tzyaps/issues/1) | Open | [Коментар](https://github.com/moggd/tzyaps/issues/1#issuecomment-7284937163) |
+| BUG-003 | [#8](https://github.com/moggd/tzyaps/issues/8) | Open | [Коментар](https://github.com/moggd/tzyaps/issues/8#issuecomment-7284958077) |
+| BUG-010 | [#9](https://github.com/moggd/tzyaps/issues/9) | Open | [Коментар](https://github.com/moggd/tzyaps/issues/9#issuecomment-7284959421) |
+| BUG-011 | [#10](https://github.com/moggd/tzyaps/issues/10) | Open | [Коментар](https://github.com/moggd/tzyaps/issues/10#issuecomment-7284960928) |
+| BUG-013 | [#11](https://github.com/moggd/tzyaps/issues/11) | Open | [Коментар](https://github.com/moggd/tzyaps/issues/11#issuecomment-7284961682) |
+| BUG-014 | [#12](https://github.com/moggd/tzyaps/issues/12) | Open | [Коментар](https://github.com/moggd/tzyaps/issues/12#issuecomment-7284962690) |
+| BUG-015 | [#13](https://github.com/moggd/tzyaps/issues/13) | Open | [Коментар](https://github.com/moggd/tzyaps/issues/13#issuecomment-7284964104) |
+| BUG-016 | [#14](https://github.com/moggd/tzyaps/issues/14) | Open | [Коментар](https://github.com/moggd/tzyaps/issues/14#issuecomment-7284964825) |
+| MOD-001 | [#15](https://github.com/moggd/tzyaps/issues/15) | Closed | [Коментар](https://github.com/moggd/tzyaps/issues/15#issuecomment-7284966319) |
+| MOD-002 | [#16](https://github.com/moggd/tzyaps/issues/16) | Closed | [Коментар](https://github.com/moggd/tzyaps/issues/16#issuecomment-7284967930) |
+| MOD-003 | [#17](https://github.com/moggd/tzyaps/issues/17) | Closed | [Коментар](https://github.com/moggd/tzyaps/issues/17#issuecomment-7284969632) |
+| MOD-004 | [#18](https://github.com/moggd/tzyaps/issues/18) | Open | [Коментар](https://github.com/moggd/tzyaps/issues/18#issuecomment-7284971116) |
+| MOD-005 | [#19](https://github.com/moggd/tzyaps/issues/19) | Closed | [Коментар](https://github.com/moggd/tzyaps/issues/19#issuecomment-7284972510) |
+| MOD-006 | [#20](https://github.com/moggd/tzyaps/issues/20) | Open | [Коментар](https://github.com/moggd/tzyaps/issues/20#issuecomment-7284974163) |
+| MOD-007 | [#21](https://github.com/moggd/tzyaps/issues/21) | Open | [Коментар](https://github.com/moggd/tzyaps/issues/21#issuecomment-7284975842) |
+| MOD-008 | [#22](https://github.com/moggd/tzyaps/issues/22) | Open | [Коментар](https://github.com/moggd/tzyaps/issues/22#issuecomment-7284976618) |
 
 ## Оновлення двох наявних карток
 
 | Картка | Зміна та стан |
 |---|---|
-| [#1](https://github.com/moggd/tzyaps/issues/1) · BUG-002 · F-30 | Додати TC-006/025 з обох прогонів, час, докази, severity Major і P3. Залишити Open. |
-| [#2](https://github.com/moggd/tzyaps/issues/2) · BUG-001 · F-130 | Додати TC-018/023, які підтверджують XML RSS і наявність власних вакансій, та P3. Залишити Open до рішення, чи задовольняє вимогу агрегований RSS. Закриття як «не відтворено» потребує погодженого критерію та дозволу на зміну стану. |
+| [#1](https://github.com/moggd/tzyaps/issues/1) · BUG-002 · F-30 | У картці зафіксовано TC-006/025, час і докази. Major / P3, Open. |
+| [#2](https://github.com/moggd/tzyaps/issues/2) · BUG-001 · F-130 | У картці зафіксовано TC-018/023, XML RSS із власними вакансіями та P3. Open до визначення прийнятності агрегованого RSS. Закриття як «не відтворено» потребує погодженого критерію та дозволу на зміну стану. |
 
-## Сім нових карток публічного demo
+## Сім доданих карток публічного demo
 
 | ID | Вимога, кейси | Severity / priority | Стан |
 |---|---|---|---|
@@ -62,29 +62,10 @@
 
 [Основні вимоги й узгоджений облік станів](defect-traceability.md).
 
-## Підготовлене уточнення станів С5
+## Синхронізація рецензій, пріоритетів і станів
 
-| Issue | Зміна після дозволу | Результат повтору 29.11.2026, 20:26:56 (Київ) |
-|---|---|---|
-| [#18 · MOD-004](https://github.com/moggd/tzyaps/issues/18) | Замінити `status:open` на `status:reopened`, залишити GitHub Open | На v2 за окладу 25 000 грн отримано 148,80 грн замість 148,81 грн. Також відтворилися інші набори на округлення. |
-| [#20 · MOD-006](https://github.com/moggd/tzyaps/issues/20) | Замінити `status:open` на `status:reopened`, залишити GitHub Open | На v2 за день до 16-річчя отримано `true` замість `false`. |
-| [#21 · MOD-007](https://github.com/moggd/tzyaps/issues/21) | Замінити `status:open` на `status:reopened`, залишити GitHub Open | На v2 для 10 000 000,01 грн виняток `IllegalArgumentException` не виник. |
+У картках #15–21 зафіксовано рецензію Микуляка Марка від 30.11.2026. Для #15, #16, #17, #19, #20 та #21 P2 замінено на P3 за С3 §4.13. Відтворення дійшло до Failed, підтверджених заблокованих кейсів немає. #18 зберегла P3. Severity кожної картки збережено. [Рецензія карток](../sprint4/module-defects.md#особиста-рецензія-карток).
 
-Під час читання трекера 30.11.2026 мітки `status:reopened` ще не було. Після дозволу створити її з описом «Дефект v1 повторно відтворився у v2».
+Стани MOD-004, MOD-006 і MOD-007 за навчальним циклом позначено `status:reopened`. Технічний GitHub Open збережено. У коментарях зазначено результат на v2 і час 30.11.2026, 17:09:27 за Києвом. [MOD-004](https://github.com/moggd/tzyaps/issues/18#issuecomment-7284971116) · [MOD-006](https://github.com/moggd/tzyaps/issues/20#issuecomment-7284974163) · [MOD-007](https://github.com/moggd/tzyaps/issues/21#issuecomment-7284975842).
 
-§3.3 методички С5 передбачає навчальний стан Fixed під час передавання v2. Повторне відтворення дає Reopened. У кожному коментарі вказати дату повтору й посилання на відповідний [звіт Surefire v2](surefire-final-v2/). #2 лишається Open до визначення прийнятності агрегованого RSS. Після змін звірити 13 Open, 4 Closed і три мітки `status:reopened`. Технічний стан GitHub уже Open у всіх трьох картках, тому проміжне закриття не потрібне. Пакет підготовлено локально.
-
-Для карток [#8](https://github.com/moggd/tzyaps/issues/8), [#9](https://github.com/moggd/tzyaps/issues/9) і [#10](https://github.com/moggd/tzyaps/issues/10) основна вимога GUI-50, S-10 лишається вторинною. Для [#13](https://github.com/moggd/tzyaps/issues/13) основна вимога GUI-40, U-10 вторинна. Для [#18](https://github.com/moggd/tzyaps/issues/18) основна вимога BL-60, BL-70 вторинна. Якщо поля карток подають обидві вимоги на одному рівні, після дозволу уточнити їхні формулювання за цим переліком.
-
-
-## Погодження модульних карток і пріоритети
-
-- Для #15–#21 додати запис фактичної рецензії Микуляка Марка від 30.11.2026. Вимоги, кроки, очікуване, фактичне й Severity погоджено. [Реєстр рецензування](../sprint4/module-defects.md#особиста-рецензія-карток).
-- Для #15, #16, #17, #19, #20, #21 замінити `priority:P2` на `priority:P3`. За С3 §4.13 P2 потребує заблокованих кейсів з ID. Релевантні виклики мають Failed, обидва історичні Blocked мають інші причини. #18 уже має P3. Застосовувати окремо від станів і зберегти Severity, module та sprint.
-- Історичний знімок і зазначені в картках результати прогонів зберігаються. Пакет підготовлено локально.
-
-## Докази для наступного оновлення
-
-- У коментарях #18, #20, #21 і #22 після дозволу додати новий повтор v2 від 30.11.2026 о 17:09:27 (Київ). Зіставлення 95 викликів підтвердило попередні повідомлення і статуси. [XML та Maven v2](regression-2026-11-30/surefire/v2/).
-- Для #1, #2 і #8–#14 використати [браузерний журнал](regression-2026-11-30/browser-results.json) з фактичним часом, ID та доказом. Для #2 зафіксувати XML власних вакансій за TC-018 і TC-023. Стан Open зберегти до рішення щодо агрегованого RSS.
-- Для чотирьох Closed verified стан не змінювати. Стан GitHub #18, #20 і #21 залишається Open, запланована мітка відображає навчальний Reopened. Зміни пріоритетів #15, #16, #17, #19, #20, #21 та записи рецензії підготовлено вище.
+У #8, #9 і #10 основна вимога GUI-50, вторинна S-10. У #13 основна GUI-40, вторинна U-10. У #18 основна BL-60, вторинна BL-70. Дефект у щільності враховується лише за основною вимогою. Нові докази наявні в усіх 17 картках, зокрема [XML вакансій BUG-001](https://github.com/moggd/tzyaps/issues/2#issuecomment-7284938039) та [повтор регресії MOD-008](https://github.com/moggd/tzyaps/issues/22#issuecomment-7284976618). [Браузерний журнал](regression-2026-11-30/browser-results.json) · [Журнал Maven v2](regression-2026-11-30/surefire/v2/maven.log).

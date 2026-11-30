@@ -1,6 +1,6 @@
 # Досьє якості · Спринт 5
 
-**Чинна редакція — [регресійний прогін 30.11.2026](regression-2026-11-30/README.md).** К1–К4 зафіксовано до запуску. Нові результати дали 128 Passed, 19 Failed, 2 Blocked та рішення No-Go. [Журнал](regression-2026-11-30/regression-log.xlsx) · [Матриця](regression-2026-11-30/traceability-matrix.xlsx) · [PDF](regression-2026-11-30/quality-report.pdf) · [DOCX](regression-2026-11-30/quality-report.docx) · [Рецензія](review-checklist.md#особиста-рецензія-чинної-редакції).
+**Чинна редакція — [регресійний прогін 30.11.2026](regression-2026-11-30/README.md).** К1–К4 зафіксовано до запуску. Нові результати дали 128 Passed, 19 Failed, 2 Blocked та рішення No-Go. [Журнал](regression-2026-11-30/regression-log.xlsx) · [Матриця](regression-2026-11-30/traceability-matrix.xlsx) · [PDF](regression-2026-11-30/quality-report.pdf) · [DOCX](regression-2026-11-30/quality-report.docx) · [Рецензію PDF підтверджено](review-checklist.md#особиста-рецензія-чинної-редакції).
 
 ## Історичні матеріали та супровідні документи
 
@@ -24,3 +24,5 @@ GitHub-трекер синхронізовано 30.11.2026. Звіт, матр�
 [Реєстр основних вимог, вторинних зв’язків і станів](defect-traceability.md).
 
 [Контрольний прогін WebDriver С4 від 30.11](../ui-scenarios.md#повний-контроль-після-доопрацювання-с4) дав 7/7. У матриці та журналі цей доказ має окремий аркуш. Історичні 149 пар С5 лишаються основою розрахунків.
+
+[Реєстр GitHub](issues-publication.md#опубліковані-картки) містить прямі посилання на коментарі в усіх 17 картках. [Докази до 20 зауважень](final-audit.md#докази-до-зауважень-с4-і-с5).
