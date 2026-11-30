@@ -35,12 +35,12 @@
 
 | ID | Вимога, кейси | Severity / priority | Стан |
 |---|---|---|---|
-| BUG-003 | GUI-50, S-10 · TC-022, TC-042 | Major / P3 | Open |
-| BUG-010 | GUI-50, S-10 · TC-021 | Major / P3 | Open |
-| BUG-011 | GUI-50, S-10 · TC-043 | Major / P3 | Open |
+| BUG-003 | GUI-50 (основна), S-10 (вторинна) · TC-022, TC-042 | Major / P3 | Open |
+| BUG-010 | GUI-50 (основна), S-10 (вторинна) · TC-021 | Major / P3 | Open |
+| BUG-011 | GUI-50 (основна), S-10 (вторинна) · TC-043 | Major / P3 | Open |
 | BUG-013 | GUI-80 · TC-035 | Normal / P3 | Open |
 | BUG-014 | SRS 1.1 §4, рядок сповіщення без ID · TC-036 | Trivial / P3 | Open |
-| BUG-015 | GUI-40, U-10 · TC-039 | Minor / P3 | Open |
+| BUG-015 | GUI-40 (основна), U-10 (вторинна) · TC-039 | Minor / P3 | Open |
 | BUG-016 | F-60 · TC-047 | Normal / P3 | Open |
 
 Кроки, очікувані та фактичні результати, час, виконавець і область рецензії — у [картках С3](../sprint3/bug-reports.md). Докази прогонів А/Б — у [журналі С3](../sprint3/execution-log.xlsx) і [журналі регресії](regression-log.xlsx). GUI-90 залишається вимогою до форми кандидата.
@@ -52,10 +52,26 @@
 | MOD-001 | BL-10 · `LeaveCalculatorTest#accrualCapsAtTwentyFour` | Major / P2 | Closed, verified для перевіреного входу |
 | MOD-002 | BL-30 · `LeaveCalculatorTest#countsWeekdaysInclusively` | Major / P2 | Closed, verified для перевірених входів |
 | MOD-003 | BL-50 · `PayrollCalculatorTest#deductsBothTaxesFromGross` | Critical / P2 | Closed, verified для перевірених входів |
-| MOD-004 | BL-60 · `PayrollCalculatorTest#roundsHourlyRate` | Minor / P3 | Open, відтворюється на v2 |
+| MOD-004 | BL-60 · `PayrollCalculatorTest#roundsHourlyRate` | Minor / P3 | Reopened · повторно відтворено на v2 |
 | MOD-005 | BL-80 · `EmployeeValidatorTest#requiresTenTaxIdDigits` | Major / P2 | Closed, verified для перевірених входів |
-| MOD-006 | BL-80 · `EmployeeValidatorTest#requiresFullSixteenYears` | Major / P2 | Open, відтворюється на v2 |
-| MOD-007 | BL-50 (SRS 1.1) · `PayrollCalculatorTest#rejectsGrossAboveLimit` | Major / P2 | Open, відтворюється на v2 |
+| MOD-006 | BL-80 · `EmployeeValidatorTest#requiresFullSixteenYears` | Major / P2 | Reopened · повторно відтворено на v2 |
+| MOD-007 | BL-50 (SRS 1.1) · `PayrollCalculatorTest#rejectsGrossAboveLimit` | Major / P2 | Reopened · повторно відтворено на v2 |
 | MOD-008 | BL-40 · `LeaveCalculatorTest#requiresPositiveDurationWithinBalance[5]`, `LeaveCalculatorTest#allowsMinimumDurationWithExactBalance` | Major / P2 | Open, регресія v2 |
 
-Симптоми v1 і повтор v2 наведено з [карток С4](../sprint4/module-defects.md) і [реєстру С5](defects-regression.md). Для кожного ключа доступні посилання на XML відповідного класу в `surefire-final-v1/` і `surefire-final-v2/`, середовище та час із відповідних [протоколів](../surefire-summary.md). Дефекти, які повторно відтворилися на v2, мають статус Open. Два додаткові спостереження BL-10/BL-30 залишаються в [триажі](defects-regression.md#спостереження-поза-звітним-набором). F-50 залишається кандидатом С2, TC-026 і TC-030 залишаються Blocked.
+Симптоми v1 і повтор v2 наведено з [карток С4](../sprint4/module-defects.md) і [реєстру С5](defects-regression.md). Для кожного ключа доступні посилання на XML відповідного класу в `surefire-final-v1/` і `surefire-final-v2/`, середовище та час із відповідних [протоколів](../surefire-summary.md). Дефекти, які повторно відтворилися на v2, мають навчальний статус Reopened і технічний стан GitHub Open. Два додаткові спостереження BL-10/BL-30 залишаються в [триажі](defects-regression.md#спостереження-поза-звітним-набором). F-50 залишається кандидатом С2, TC-026 і TC-030 залишаються Blocked.
+
+[Основні вимоги й узгоджений облік станів](defect-traceability.md).
+
+## Підготовлене уточнення станів С5
+
+| Issue | Зміна після дозволу | Результат повтору 29.11.2026, 20:26:56 (Київ) |
+|---|---|---|
+| [#18 · MOD-004](https://github.com/moggd/tzyaps/issues/18) | Замінити `status:open` на `status:reopened`, залишити GitHub Open | На v2 за окладу 25 000 грн отримано 148,80 грн замість 148,81 грн. Також відтворилися інші набори на округлення. |
+| [#20 · MOD-006](https://github.com/moggd/tzyaps/issues/20) | Замінити `status:open` на `status:reopened`, залишити GitHub Open | На v2 за день до 16-річчя отримано `true` замість `false`. |
+| [#21 · MOD-007](https://github.com/moggd/tzyaps/issues/21) | Замінити `status:open` на `status:reopened`, залишити GitHub Open | На v2 для 10 000 000,01 грн виняток `IllegalArgumentException` не виник. |
+
+Під час читання трекера 30.11.2026 мітки `status:reopened` ще не було. Після дозволу створити її з описом «Дефект v1 повторно відтворився у v2».
+
+§3.3 методички С5 передбачає навчальний стан Fixed під час передавання v2. Повторне відтворення дає Reopened. У кожному коментарі вказати дату повтору й посилання на відповідний [звіт Surefire v2](surefire-final-v2/). #2 лишається Open до визначення прийнятності агрегованого RSS. Після змін звірити 13 Open, 4 Closed і три мітки `status:reopened`. Технічний стан GitHub уже Open у всіх трьох картках, тому проміжне закриття не потрібне. Пакет підготовлено локально.
+
+Для карток [#8](https://github.com/moggd/tzyaps/issues/8), [#9](https://github.com/moggd/tzyaps/issues/9) і [#10](https://github.com/moggd/tzyaps/issues/10) основна вимога GUI-50, S-10 лишається вторинною. Для [#13](https://github.com/moggd/tzyaps/issues/13) основна вимога GUI-40, U-10 вторинна. Для [#18](https://github.com/moggd/tzyaps/issues/18) основна вимога BL-60, BL-70 вторинна. Якщо поля карток подають обидві вимоги на одному рівні, після дозволу уточнити їхні формулювання за цим переліком.
