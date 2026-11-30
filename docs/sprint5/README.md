@@ -1,5 +1,9 @@
 # Досьє якості · Спринт 5
 
+**Чинна редакція — [регресійний прогін 30.11.2026](regression-2026-11-30/README.md).** К1–К4 зафіксовано до запуску. Нові результати дали 128 Passed, 19 Failed, 2 Blocked та рішення No-Go. [Журнал](regression-2026-11-30/regression-log.xlsx) · [Матриця](regression-2026-11-30/traceability-matrix.xlsx) · [PDF](regression-2026-11-30/quality-report.pdf) · [DOCX](regression-2026-11-30/quality-report.docx) · [Рецензія](review-checklist.md#особиста-рецензія-чинної-редакції).
+
+## Історичні матеріали та супровідні документи
+
 - [План і критерії випуску](regression-plan.md)
 - [Журнал регресії](regression-log.xlsx) · [Метрики й формули](metrics.md)
 - [Матриця простежуваності](traceability-matrix.xlsx)
