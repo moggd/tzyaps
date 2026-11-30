@@ -13,6 +13,8 @@
 
 [Тест Selenium IDE TC-032](../selenium-ide/personal.side) додано у форматі SIDE. Використано команди open, click, waitForElementVisible, assertElementPresent, assertText і verifyText. [Java-експорт](../selenium-ide/export/) створено офіційним експортером. Відтворення виконано [Selenium IDE SIDE Runner](sprint4/ui/selenium-ide.log) з одним воркером. У [графічному Selenium IDE](sprint4/ui/selenium-ide-desktop.log) перевірено початкові дев’ять команд. Пізніше натискання Login записано в режимі Record і додано на місце кроку Click. Основний локатор уточнено. [Запис](sprint4/ui/selenium-ide-record.log) · [перший запуск з тайм-аутом](sprint4/ui/selenium-ide-first-replay.log) · [успішне відтворення С4](sprint4/ui/selenium-ide-recorded-replay.log) · [незалежне відтворення С5](sprint5/ui/selenium-ide-recorded-replay.log).
 
+Канонічний SIDE містить дев’ять кроків. Такий самий порядок має Java-експорт: відкриття форми, очікування двох полів, перевірка маскування, Login, очікування й перевірка двох попереджень та перевірка наявності Username. Два додаткові експериментальні кроки запису виконували повторний клік за згенерованим атрибутом і прокрутку. Оригінальний запис збережено в Git у редакції `3dff08f`, а ці кроки вилучено зі сценарію відтворення. [Повторне відтворення дев’яти кроків 30.11.2026](sprint4/ui/teacher-review/selenium-ide-replay.log) завершилося 1/1, у журналі наведено SHA-256 SIDE.
+
 Результати WebDriver — [С4](sprint4/ui/maven.log) і [С5](sprint5/ui/maven.log).
 
 ## Додаткові перевірки WebDriver
