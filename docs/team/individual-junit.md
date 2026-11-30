@@ -30,3 +30,14 @@
 | `LeaveAccrualContributionTest.java` | `21ce2574e9fe7a7340255049261d48ce4679ac43e13ba0bbfcecba86e790ba76` | `21ce2574e9fe7a7340255049261d48ce4679ac43e13ba0bbfcecba86e790ba76` |
 
 [Підсумкові звіти Surefire](../surefire-summary.md) · [Журнал рецензій](review-confirmations.md) · [Робочі місця](workstation-evidence.md)
+
+## Слід особистих рецензій у GitHub
+
+У кожному з чотирьох PR фактичний рецензент опублікував зі свого акаунта підсумок рецензії від 28.11.2026. У коментарях звірено ім’я класу, рішення та SHA авторського коміту з відповідним PR. Коментарі додано після злиття PR.
+
+| PR | Рецензент | Авторський коміт | Запис рецензії |
+|---|---|---|---|
+| [#4](https://github.com/moggd/tzyaps/pull/4) | Микуляк Марко · `moggd` | `237e898077e0aee68fa7cb0abe7e7d78eb746640` | [Коментар](https://github.com/moggd/tzyaps/pull/4#issuecomment-7283153083) |
+| [#5](https://github.com/moggd/tzyaps/pull/5) | Гавриш Роман · `Raman-2313` | `84b907783ea0ec74d6fabb90d1d0b2171e8325c6` | [Коментар](https://github.com/moggd/tzyaps/pull/5#issuecomment-7283300890) |
+| [#6](https://github.com/moggd/tzyaps/pull/6) | Дарнопих Артем · `Artem-Darnopykh` | `e7e147f3834dbb9de07604e2dcdf6d586a751b3e` | [Коментар](https://github.com/moggd/tzyaps/pull/6#issuecomment-7284240498) |
+| [#7](https://github.com/moggd/tzyaps/pull/7) | Лебідь Антон · `Jonahamore` | `56bde8337f71af7f8607dbff52f7da33779ba2ef` | [Коментар](https://github.com/moggd/tzyaps/pull/7#issuecomment-7284571877) |

@@ -4,5 +4,6 @@ target/
 *.iml
 /_materials/
 /.qa-local/
-/src/main/java/ua/kpi/tzyapz/personal/
 *.xlsx.inspect.ndjson
+
+/TEACHER_REVIEW_CHECKLIST.md

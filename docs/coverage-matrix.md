@@ -27,3 +27,22 @@
 Підсумковий прогін охопив 45 методів, 95 викликів на версію. Особисті коміти злиті, рецензії базових класів обліковуються окремо. [Звіряння внесків](team/individual-junit.md) · [Журнал рецензій](team/review-confirmations.md)
 
 [Розподіл рецензування базових класів](team/base-test-reviews.md).
+
+## Дванадцять індивідуальних методів
+
+| Автор · клас і метод | Вимога й перевірений вхід | Очікуваний результат | v1 / v2 | Рецензент |
+|---|---|---|---|---|
+| Микуляк · `LeaveAccrualContributionTest#accruesFourDaysAfterTwoMonths` | BL-10 · два повні місяці | 4 дні | Passed / Passed | Лебідь |
+| Микуляк · `LeaveAccrualContributionTest#carriesTwoUnusedDays` | BL-20 · залишок 2 дні, нижче межі 5 | 2 дні | Passed / Passed | Лебідь |
+| Микуляк · `LeaveAccrualContributionTest#countsOneWeekdayFromSaturdayToMonday` | BL-30 · 05–07.09.2026, кінцевий понеділок включно | 1 робочий день | Failed MOD-002 / Passed | Лебідь |
+| Гавриш · `PayrollContributionTest#deductsTaxesFromGrossOf42Point42` | BL-50 · 42,42 грн, дробові копійки після податків | 32,66 грн | Failed MOD-003 / Passed | Микуляк |
+| Гавриш · `PayrollContributionTest#calculatesHourlyRateFrom16800` | BL-60 · 16 800 грн / 168 год | 100,00 грн | Passed / Passed | Микуляк |
+| Гавриш · `PayrollContributionTest#roundsOvertimePayForHalfAnHour` | BL-70 · ставка з окладу 84 грн, 0,5 год, результат до округлення 0,375 | 0,38 грн | Passed / Passed | Микуляк |
+| Дарнопих · `EmployeeFieldsContributionTest#rejectsEmailWithNoLocalPart` | BL-80 · порожня частина перед @ | false | Passed / Passed | Гавриш, Микуляк |
+| Дарнопих · `EmployeeFieldsContributionTest#rejectsTaxIdWithSpaceAndNineDigits` | BL-80 · 9 цифр і пробіл, загалом 10 символів | false | Passed / Passed | Гавриш, Микуляк |
+| Дарнопих · `EmployeeFieldsContributionTest#acceptsLeapDayHireDateBeforeToday` | BL-80 · найм 29.02.2024, поточна дата 01.03.2024 | true | Passed / Passed | Гавриш, Микуляк |
+| Лебідь · `EmployeeErrorsContributionTest#reportsOnlyEmailError` | BL-80 · лише пошта invalid | [EMAIL] | Passed / Passed | Дарнопих, Микуляк |
+| Лебідь · `EmployeeErrorsContributionTest#reportsOnlyTaxIdError` | BL-80 · 10 символів, літера у РНОКПП | [TAX_ID] | Passed / Passed | Дарнопих, Микуляк |
+| Лебідь · `EmployeeErrorsContributionTest#reportsOnlyFutureHireDateError` | BL-80 · найм на один день після поточної дати | [HIRE_DATE] | Passed / Passed | Дарнопих, Микуляк |
+
+[PR та підсумкові прогони](team/individual-junit.md) · [Зафіксовані особисті рецензії](team/review-confirmations.md).

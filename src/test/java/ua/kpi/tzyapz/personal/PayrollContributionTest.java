@@ -10,6 +10,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 class PayrollContributionTest {
     @Test
     @DisplayName("BL-50 Сума на руки з 42,42 грн")
+    // MOD-003: відтворюється на модулі v1.
     void deductsTaxesFromGrossOf42Point42() {
         PayrollCalculator calculator = new PayrollCalculator();
         assertEquals(new BigDecimal("32.66"), calculator.net(new BigDecimal("42.42")));

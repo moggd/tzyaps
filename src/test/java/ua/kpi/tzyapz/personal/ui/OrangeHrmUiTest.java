@@ -4,6 +4,7 @@ import static org.junit.jupiter.api.Assertions.*;
 import static org.openqa.selenium.support.ui.ExpectedConditions.*;
 
 import java.time.Duration;
+import java.util.UUID;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterEach;
@@ -90,11 +91,56 @@ class OrangeHrmUiTest {
         assertTrue(driver.getCurrentUrl().endsWith("/auth/login"));
     }
 
-    private void addUser() {
-        signIn();
+    private String createOwnEmployee() {
+        String suffix = UUID.randomUUID().toString().substring(0, 8);
+        click(By.linkText("PIM"));
+        click(By.linkText("Add Employee"));
+        visible(By.name("firstName")).sendKeys("KpiC");
+        visible(By.name("lastName")).sendKeys(suffix);
+        WebElement employeeId = visible(fieldGroup("Employee Id")).findElement(By.tagName("input"));
+        int oldLength = employeeId.getDomProperty("value").length();
+        employeeId.sendKeys(Keys.ARROW_RIGHT.toString().repeat(oldLength),
+                Keys.BACK_SPACE.toString().repeat(oldLength), suffix);
+        assertEquals(suffix, employeeId.getDomProperty("value"), "Ідентифікатор синтетичного працівника");
+        click(SUBMIT);
+        wait.until(d -> d.getCurrentUrl().contains("/pim/viewPersonalDetails/")
+                || !validationErrors().isEmpty());
+        assertTrue(driver.getCurrentUrl().contains("/pim/viewPersonalDetails/"),
+                () -> "Не створено синтетичного працівника: "
+                        + validationErrors().stream().map(WebElement::getText).toList());
+        return "KpiC " + suffix;
+    }
+
+    private void choose(String label, String value) {
+        visible(fieldGroup(label)).findElement(By.cssSelector(".oxd-select-text")).click();
+        clickOption(value);
+    }
+
+    private void clickOption(String value) {
+        click(By.xpath("//*[@role='option'][normalize-space()='" + value + "']"));
+    }
+
+    private void selectEmployee(String employee) {
+        field("Employee Name").sendKeys(employee);
+        clickOption(employee);
+    }
+
+    private WebElement field(String label) {
+        return visible(fieldGroup(label)).findElement(By.tagName("input"));
+    }
+
+    private List<WebElement> validationErrors() {
+        return driver.findElements(By.cssSelector(".oxd-input-field-error-message"))
+                .stream().filter(WebElement::isDisplayed).toList();
+    }
+
+    private void assertUsernameAbsent(String candidate) {
         click(By.linkText("Admin"));
-        click(button("Add"));
-        visible(fieldGroup("User Role"));
+        field("Username").sendKeys(candidate);
+        click(button("Search"));
+        visible(By.xpath("(//span[normalize-space()='No Records Found'])[1]"));
+        assertTrue(driver.findElements(By.xpath(
+                "//div[@role='cell'][normalize-space()='" + candidate + "']")).isEmpty());
     }
 
     @Test
@@ -129,12 +175,26 @@ class OrangeHrmUiTest {
     @Test
     @DisplayName("TC-004 · F-30 · Username із чотирьох символів")
     void usernameBelowMinimum() {
-        addUser();
+        signIn();
+        String employee = createOwnEmployee();
+        String username = "K" + UUID.randomUUID().toString().substring(0, 3);
+        assertUsernameAbsent(username);
+        click(button("Add"));
+        choose("User Role", "ESS");
+        selectEmployee(employee);
+        choose("Status", "Enabled");
+        String password = "KpiC!" + UUID.randomUUID() + "7";
+        field("Password").sendKeys(password);
+        field("Confirm Password").sendKeys(password);
         By group = fieldGroup("Username");
-        visible(group).findElement(By.cssSelector("input")).sendKeys("usr4", Keys.TAB);
+        field("Username").sendKeys(username, Keys.TAB);
         click(SUBMIT);
         wait.until(textToBePresentInElementLocated(group, "Should be at least 5 characters"));
         assertTrue(driver.getCurrentUrl().endsWith("/admin/saveSystemUser"));
+        List<WebElement> visibleErrors = validationErrors();
+        assertEquals(1, visibleErrors.size(), "Лише Username має помилку валідації");
+        assertEquals("Should be at least 5 characters", visibleErrors.get(0).getText());
+        assertUsernameAbsent(username);
         signOut();
     }
 
@@ -142,7 +202,18 @@ class OrangeHrmUiTest {
     @DisplayName("TC-009 · F-60 · Вкладки профілю працівника")
     void employeeProfileTabs() {
         signIn();
-        click(By.linkText("My Info"));
+        String employee = createOwnEmployee();
+        String profileUrl = driver.getCurrentUrl();
+        String lastName = employee.substring("KpiC ".length());
+        click(By.linkText("Employee List"));
+        selectEmployee(employee);
+        WebElement previousRow = visible(By.cssSelector(".oxd-table-body .oxd-table-card"));
+        click(button("Search"));
+        wait.until(stalenessOf(previousRow));
+        click(By.xpath("//div[@role='cell'][normalize-space()='" + lastName + "']"));
+        wait.until(urlToBe(profileUrl));
+        wait.until(attributeToBe(By.name("firstName"), "value", "KpiC"));
+        wait.until(attributeToBe(By.name("lastName"), "value", lastName));
         for (String tab : List.of("Personal Details", "Contact Details", "Emergency Contacts", "Dependents",
                 "Immigration", "Job", "Salary", "Report-to", "Qualifications", "Memberships")) {
             assertTrue(visible(By.linkText(tab)).isDisplayed(), tab);
@@ -189,7 +260,7 @@ class OrangeHrmUiTest {
 
     @Test
     @EnabledIfEnvironmentVariable(named = "ORANGEHRM_ESS_USERNAME", matches = ".+")
-    @DisplayName("TC-010 / GUI-70 · контроль форми Apply Leave без подання")
+    @DisplayName("TC-041 / GUI-70 · формат залишку на формі Apply Leave")
     void leaveApplicationFormForOwnEmployee() {
         String password = System.getenv("ORANGEHRM_ESS_PASSWORD");
         assertTrue(password != null && !password.isBlank(), "Потрібен пароль власного ESS");
