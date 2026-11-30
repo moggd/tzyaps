@@ -10,19 +10,21 @@
 | Starter на робочих місцях | Maven на JDK 17 і 7/7 | Підтверджено на чотирьох робочих місцях. Сім знімків перевірено. [Реєстр](../team/workstation-evidence.md) |
 | Рецензування кожного класу | Рецензія зміненого UI-класу очікується | Збережено погодження чотирьох авторських і трьох незмінених базових класів. Погодження Марка для `OrangeHrmUiTest` стосується `04fcef9`. [Реєстр](../team/base-test-reviews.md) · [межі рецензії UI](../team/orangehrm-ui-personal-review.md) |
 
-У підсумковому прогоні 21 падіння JUnit на v1 охоплює сім окремих причин. Два додані випадки відтворюють наявні MOD-002 та MOD-003. Виконання підтверджують [підсумкові звіти Surefire](../sprint5/surefire-final-v1/). Код модуля використано з архіву викладача.
+У підсумковому прогоні 21 падіння JUnit на v1 охоплює сім окремих причин. Два додані випадки відтворюють наявні MOD-002 та MOD-003. Виконання підтверджують [підсумкові звіти Surefire](../sprint5/surefire-final-v1/). Код модуля збігається з архівом викладача.
+
+**Стан v1.** Збірка компілюється. З 95 перевірок 74 пройшли, 21 відтворила сім дефектів. Помилкова сума виплати MOD-003 має рівень Critical. Рекомендувати v1 до випуску за цими результатами не можна.
 
 **Mac Микуляка Марка, 29.11.2026.** [Вивід `mvn -v`](workstation-marko/mvn-version.log) · [вивід `mvn test`](workstation-marko/mvn-test.log). У доказах видно Maven 3.10.2, JDK 17.0.21.1 та 7/7. Особистий запуск о 20:49:16 має окремі [PNG версії](workstation-evidence/marko/mvn-version.png) і [PNG результату](workstation-evidence/marko/mvn-test.png). [Картка рецензії OrangeHrmUiTest](../team/orangehrm-ui-personal-review.md).
 
 ## Відтворення запусків
 
-Виконуйте команди з кореня репозиторію. Потрібні Python 3, JDK 17, Maven, Chrome для WebDriver та доступ до demo. Завантажте оригінальні ZIP спринтів 4 і 5 з курсу у `_materials/`. Скрипт перевіряє SHA-256 і розпаковує лише модуль `personal`. Файли модуля залишаються локально. Підготовка v2 копіює актуальні тестові файли з тієї самої копії Git.
+Виконуйте команди з кореня репозиторію. Для v1 потрібні JDK 17 і Maven. Оригінальні класи v1 включено до проєкту і [звірено з архівом](v1-source-verification.md). Архів потрібен лише для окремого запуску v2. Для UI потрібен Chrome і доступ до OrangeHRM.
 
 ```sh
 mvn -v
-python3 scripts/prepare-module.py v1 _materials/*4_code.zip
 mvn clean test
 mvn -Dtest=OrangeHrmUiTest -DexcludedGroups=none test
+# Для v2 покладіть оригінальний ZIP С5 у _materials/.
 python3 scripts/prepare-module.py v2 _materials/*5_code.zip
 mvn -f .qa-local/v2/pom.xml clean test
 ```
