@@ -56,28 +56,17 @@
           "value": ""
         },
         {
+          "id": "9bd1d651-e142-4c89-96be-35f4d572173f",
+          "comment": "",
           "command": "click",
           "target": "css=button[type=submit]",
-          "value": "",
-          "insertBeforeLastCommand": false,
-          "frameLocation": "root",
-          "winHandleId": "root",
-          "id": "dfb5bc08-c814-49f2-8efb-53be0f94f749",
           "targets": [
             [
               "css=button[type=submit]",
               "css:finder"
-            ],
-            [
-              "xpath=(//button[@type='submit' and text()=' Login '])[1]",
-              "xpath:attributes"
-            ],
-            [
-              "xpath=//button[contains(.,'Login')]",
-              "xpath:innerText"
             ]
           ],
-          "comment": "Натискання записано в Selenium IDE Desktop. Основний локатор уточнено."
+          "value": ""
         },
         {
           "id": "c0f4fca1-cb25-4a18-b4a8-dd92ac157dab",
@@ -130,6 +119,52 @@
             ]
           ],
           "value": ""
+        },
+        {
+          "command": "click",
+          "target": "css=[data-v-10d463b7]",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "dfb5bc08-c814-49f2-8efb-53be0f94f749",
+          "targets": [
+            [
+              "css=[data-v-10d463b7]",
+              "css:data-attr"
+            ],
+            [
+              "css=.oxd-button",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='submit' and text()=' Login '])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='app']/div/div/div/div/div[2]/div[2]/form/div[3]/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Login')]",
+              "xpath:innerText"
+            ]
+          ]
+        },
+        {
+          "command": "runScript",
+          "target": "window.scrollTo(0,209.5)",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "e576d057-83a4-4832-b30b-6505529b6964",
+          "targets": [
+            [
+              "window.scrollTo(0,209.5)",
+              ""
+            ]
+          ]
         }
       ]
     }
