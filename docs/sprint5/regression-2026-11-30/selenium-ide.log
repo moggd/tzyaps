@@ -1,0 +1,19 @@
+2026-11-30T17:10:52+02:00
+(node:63025) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+info: Running test TC032 Empty Login
+info: ✓ TC032 Empty Login › open | /web/index.php/auth/login
+info: ✓ TC032 Empty Login › waitForElementVisible | name=username | 20000
+info: ✓ TC032 Empty Login › waitForElementVisible | name=password | 20000
+info: ✓ TC032 Empty Login › assertElementPresent | css=input[name=password][type=password]
+info: ✓ TC032 Empty Login › click | css=button[type=submit]
+info: ✓ TC032 Empty Login › waitForElementVisible | css=.oxd-input-field-error-message | 20000
+info: ✓ TC032 Empty Login › assertText | css=.oxd-input-field-error-message | Required
+info: ✓ TC032 Empty Login › verifyText | xpath=(//span[normalize-space()="Required"])[2] | Required
+info: ✓ TC032 Empty Login › assertElementPresent | name=username
+info: Finished test TC032 Empty Login Success
+Test Suites: 1 passed, 1 total
+Tests:       1 passed, 1 total
+Snapshots:   0 total
+Time:        5.138 s
+Ran all test suites within paths "<selenium-side-runner>/dist/main.test.js".

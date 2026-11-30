@@ -1,0 +1,53 @@
+{
+  "planCommit": "815ef9113023d1855e3ff73b095a95656a7ac0e1",
+  "startedAt": "2026-11-30T17:09:24+02:00",
+  "testSha256": {
+    "src/test/java/ua/kpi/tzyapz/personal/EmployeeErrorsContributionTest.java": "5b29896d8e6c6a197486b63176df8fb73aa5d98182c3417b240fd3f959b46cd4",
+    "src/test/java/ua/kpi/tzyapz/personal/EmployeeFieldsContributionTest.java": "f6a503028a4a79bd75cfebcce29a544b6e25927d79f95ba337c1d579a56915d3",
+    "src/test/java/ua/kpi/tzyapz/personal/EmployeeValidatorTest.java": "29a39872f925a666c7f299d353adde36a315d71a5a8612735c8a6d2fb09b38b6",
+    "src/test/java/ua/kpi/tzyapz/personal/LeaveAccrualContributionTest.java": "838d604938fada4273af9bfc307a0513faaba68ceb3aa86516936c66c258f58b",
+    "src/test/java/ua/kpi/tzyapz/personal/LeaveCalculatorTest.java": "d78501503aede7bfc159885167f591e111a830b618f6d37d57daad89a064efd8",
+    "src/test/java/ua/kpi/tzyapz/personal/PayrollCalculatorTest.java": "17af7dcdd555624c4375bec46f41688ea2d98e4f33f5c5846a4b13d4624c6c75",
+    "src/test/java/ua/kpi/tzyapz/personal/PayrollContributionTest.java": "87aba2e19ebfd8dbe946b166ff98bf651d15ada9b34067847b225a6fc48e042d",
+    "src/test/java/ua/kpi/tzyapz/personal/ui/OrangeHrmUiTest.java": "2d8aa8573397a4706cbfdba455bc078720a3186cc7c0523d6731a6fb8ef82f09"
+  },
+  "modules": {
+    "v1": {
+      "archiveSha256": "3318f380c8a9c00a28fba1bd7ad0bcd2b0464be66965937ff87b1d0210a31c1b",
+      "files": {
+        "pom.xml": "d1fd3bcea8adcc605a47ac02bd10dc75c75270d8f2cd0bb21b60a61b21f3f4a1",
+        "src/main/java/ua/kpi/tzyapz/personal/LeaveCalculator.java": "a2b2da260e8f409cb2225b534f84957973dda61c313e6b7c9d9bb09b23ad575e",
+        "src/main/java/ua/kpi/tzyapz/personal/PayrollCalculator.java": "041b83f398b08356b65706185523d6374ca12bfe153f77f3fbf4651271acae34",
+        "src/main/java/ua/kpi/tzyapz/personal/EmployeeValidator.java": "078e2bec97ea581a00ece078b79731b2ae675fe62b0cb39bce51b83738fa852a"
+      },
+      "finishedAt": "2026-11-30T17:09:27+02:00",
+      "results": {
+        "passed": 74,
+        "failure": 21
+      }
+    },
+    "v2": {
+      "archiveSha256": "0f9c0c6b5da960186af53dddf637b976718b1c50f4ddce0917006646b325933c",
+      "files": {
+        "pom.xml": "deb7d554148bfc5288b907b019611b1c0bda7a3af1c138337064b5607bb0fd9e",
+        "src/main/java/ua/kpi/tzyapz/personal/LeaveCalculator.java": "be01ebd9448a6cae91b94f453268da628ec0f12f672c6fb35815ecfb3550a5e2",
+        "src/main/java/ua/kpi/tzyapz/personal/PayrollCalculator.java": "b68a9c8c693d129eed2f32f78c52aeb5ede3d617b5a1bad618ee591ca966322f",
+        "src/main/java/ua/kpi/tzyapz/personal/EmployeeValidator.java": "b03d344c2bd31228cbe6757d55768017ed0bb1b9b45e024010e7788311f6fd07"
+      },
+      "finishedAt": "2026-11-30T17:09:27+02:00",
+      "results": {
+        "passed": 86,
+        "failure": 9
+      }
+    }
+  },
+  "webdriver": {
+    "startedAt": "2026-11-30T17:10:54+02:00",
+    "finishedAt": "2026-11-30T17:12:19+02:00",
+    "passed": 7
+  },
+  "seleniumIde": {
+    "startedAt": "2026-11-30T17:10:52+02:00",
+    "stepsPassed": 9
+  }
+}
