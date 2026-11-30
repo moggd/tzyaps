@@ -49,13 +49,13 @@
 
 | ID | Вимога та ключ у Surefire | Severity / priority | Стан після реєстрації і внесення результату v2 |
 |---|---|---|---|
-| MOD-001 | BL-10 · `LeaveCalculatorTest#accrualCapsAtTwentyFour` | Major / P2 | Closed, verified для перевіреного входу |
-| MOD-002 | BL-30 · `LeaveCalculatorTest#countsWeekdaysInclusively` | Major / P2 | Closed, verified для перевірених входів |
-| MOD-003 | BL-50 · `PayrollCalculatorTest#deductsBothTaxesFromGross` | Critical / P2 | Closed, verified для перевірених входів |
+| MOD-001 | BL-10 · `LeaveCalculatorTest#accrualCapsAtTwentyFour` | Major / P3 | Closed, verified для перевіреного входу |
+| MOD-002 | BL-30 · `LeaveCalculatorTest#countsWeekdaysInclusively` | Major / P3 | Closed, verified для перевірених входів |
+| MOD-003 | BL-50 · `PayrollCalculatorTest#deductsBothTaxesFromGross` | Critical / P3 | Closed, verified для перевірених входів |
 | MOD-004 | BL-60 · `PayrollCalculatorTest#roundsHourlyRate` | Minor / P3 | Reopened · повторно відтворено на v2 |
-| MOD-005 | BL-80 · `EmployeeValidatorTest#requiresTenTaxIdDigits` | Major / P2 | Closed, verified для перевірених входів |
-| MOD-006 | BL-80 · `EmployeeValidatorTest#requiresFullSixteenYears` | Major / P2 | Reopened · повторно відтворено на v2 |
-| MOD-007 | BL-50 (SRS 1.1) · `PayrollCalculatorTest#rejectsGrossAboveLimit` | Major / P2 | Reopened · повторно відтворено на v2 |
+| MOD-005 | BL-80 · `EmployeeValidatorTest#requiresTenTaxIdDigits` | Major / P3 | Closed, verified для перевірених входів |
+| MOD-006 | BL-80 · `EmployeeValidatorTest#requiresFullSixteenYears` | Major / P3 | Reopened · повторно відтворено на v2 |
+| MOD-007 | BL-50 (SRS 1.1) · `PayrollCalculatorTest#rejectsGrossAboveLimit` | Major / P3 | Reopened · повторно відтворено на v2 |
 | MOD-008 | BL-40 · `LeaveCalculatorTest#requiresPositiveDurationWithinBalance[5]`, `LeaveCalculatorTest#allowsMinimumDurationWithExactBalance` | Major / P2 | Open, регресія v2 |
 
 Симптоми v1 і повтор v2 наведено з [карток С4](../sprint4/module-defects.md) і [реєстру С5](defects-regression.md). Для кожного ключа доступні посилання на XML відповідного класу в `surefire-final-v1/` і `surefire-final-v2/`, середовище та час із відповідних [протоколів](../surefire-summary.md). Дефекти, які повторно відтворилися на v2, мають навчальний статус Reopened і технічний стан GitHub Open. Два додаткові спостереження BL-10/BL-30 залишаються в [триажі](defects-regression.md#спостереження-поза-звітним-набором). F-50 залишається кандидатом С2, TC-026 і TC-030 залишаються Blocked.
@@ -75,3 +75,10 @@
 §3.3 методички С5 передбачає навчальний стан Fixed під час передавання v2. Повторне відтворення дає Reopened. У кожному коментарі вказати дату повтору й посилання на відповідний [звіт Surefire v2](surefire-final-v2/). #2 лишається Open до визначення прийнятності агрегованого RSS. Після змін звірити 13 Open, 4 Closed і три мітки `status:reopened`. Технічний стан GitHub уже Open у всіх трьох картках, тому проміжне закриття не потрібне. Пакет підготовлено локально.
 
 Для карток [#8](https://github.com/moggd/tzyaps/issues/8), [#9](https://github.com/moggd/tzyaps/issues/9) і [#10](https://github.com/moggd/tzyaps/issues/10) основна вимога GUI-50, S-10 лишається вторинною. Для [#13](https://github.com/moggd/tzyaps/issues/13) основна вимога GUI-40, U-10 вторинна. Для [#18](https://github.com/moggd/tzyaps/issues/18) основна вимога BL-60, BL-70 вторинна. Якщо поля карток подають обидві вимоги на одному рівні, після дозволу уточнити їхні формулювання за цим переліком.
+
+
+## Погодження модульних карток і пріоритети
+
+- Для #15–#21 додати запис фактичної рецензії Микуляка Марка від 30.11.2026. Вимоги, кроки, очікуване, фактичне й Severity погоджено. [Реєстр рецензування](../sprint4/module-defects.md#особиста-рецензія-карток).
+- Для #15, #16, #17, #19, #20, #21 замінити `priority:P2` на `priority:P3`. За С3 §4.13 P2 потребує заблокованих кейсів з ID. Релевантні виклики мають Failed, обидва історичні Blocked мають інші причини. #18 уже має P3. Застосовувати окремо від станів і зберегти Severity, module та sprint.
+- Історичний знімок і зазначені в картках результати прогонів зберігаються. Пакет підготовлено локально.
