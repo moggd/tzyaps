@@ -1,0 +1,43 @@
+{
+  "case": "S-20",
+  "scope": "protected page with and without an authenticated session; no idle timing",
+  "events": [
+    {
+      "label": "fresh-context",
+      "time": "2026-11-30T06:18:33.472Z",
+      "final": "auth/login",
+      "visible": "Login",
+      "chain": [
+        {
+          "route": "dashboard/index",
+          "http": 302
+        },
+        {
+          "route": "auth/login",
+          "http": 200
+        }
+      ]
+    },
+    {
+      "label": "own-ess",
+      "time": "2026-11-30T06:18:37.894Z",
+      "final": "dashboard/index",
+      "visible": "Dashboard",
+      "chain": [
+        {
+          "route": "dashboard/index",
+          "http": 200
+        }
+      ]
+    },
+    {
+      "label": "unavailable",
+      "time": "2026-11-30T06:18:47.963Z",
+      "stage": "explicit logout",
+      "error": "TimeoutError",
+      "tc026": "Blocked"
+    }
+  ],
+  "browser": "Chrome 158.0.8127.37",
+  "hostOS": "27.2.0"
+}

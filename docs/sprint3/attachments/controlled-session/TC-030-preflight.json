@@ -1,0 +1,49 @@
+{
+  "test": "TC-030",
+  "purpose": "fixture preflight only",
+  "oldFixtureRecheck": {
+    "event": "preflight-unavailable",
+    "time": "2026-11-30T06:11:16.389Z",
+    "error": "TimeoutError",
+    "reason": "locator.waitFor: Timeout 16000ms exceeded."
+  },
+  "events": [
+    {
+      "event": "date-format",
+      "time": "2026-11-30T06:11:55.647Z",
+      "hints": [
+        "yyyy-dd-mm",
+        "yyyy-dd-mm"
+      ],
+      "initial": [
+        "",
+        ""
+      ]
+    },
+    {
+      "event": "preflight-form",
+      "time": "2026-11-30T06:11:55.880Z",
+      "selection": "CAN - Bereavement",
+      "balance": "2.00 Day(s)",
+      "day": "2026-12-04",
+      "values": [
+        "2026-04-12",
+        "2026-04-12"
+      ],
+      "canApply": true
+    },
+    {
+      "event": "u20-preflight",
+      "time": "2026-11-30T06:11:55.946Z",
+      "type": "CAN - Bereavement",
+      "day": "2026-12-04",
+      "balance": "2.00 Day(s)",
+      "fieldFormat": "yyyy-dd-mm",
+      "confirmedAt": "2026-11-30T06:11:55.945Z",
+      "chrome": "158.0.8127.37"
+    }
+  ],
+  "applicationSubmitted": false,
+  "participantObservation": false,
+  "status": "Blocked"
+}
