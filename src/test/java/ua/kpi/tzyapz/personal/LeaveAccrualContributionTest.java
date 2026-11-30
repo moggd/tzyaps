@@ -26,6 +26,9 @@ class LeaveAccrualContributionTest {
     @DisplayName("BL-30 Субота–понеділок містить один робочий день")
     void countsOneWeekdayFromSaturdayToMonday() {
         LeaveCalculator calculator = new LeaveCalculator();
+        assertEquals(1, calculator.durationDays(LocalDate.of(2026, 9, 5), LocalDate.of(2026, 9, 7)));    // MOD-002: відтворюється на модулі v1.
+    void countsOneWeekdayFromSaturdayToMonday() {
+        LeaveCalculator calculator = new LeaveCalculator();
         assertEquals(1, calculator.durationDays(LocalDate.of(2026, 9, 5), LocalDate.of(2026, 9, 7)));
     }
 

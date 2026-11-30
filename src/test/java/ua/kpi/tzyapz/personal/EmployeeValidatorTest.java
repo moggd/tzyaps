@@ -24,6 +24,8 @@ class EmployeeValidatorTest {
     @ParameterizedTest
     @CsvSource({"012345678,false", "0123456789,true", "01234567890,false", "01234A6789,false", "'',false", ",false"})
     void requiresTenTaxIdDigits(String taxId, boolean expected) {
+        assertEquals(expected, employee.isValidTaxId(taxId));    // MOD-005: відтворюється на модулі v1.
+    void requiresTenTaxIdDigits(String taxId, boolean expected) {
         assertEquals(expected, employee.isValidTaxId(taxId));
     }
 
@@ -37,6 +39,8 @@ class EmployeeValidatorTest {
     @DisplayName("BL-80 · Вік від шістнадцятого дня народження включно")
     @ParameterizedTest
     @CsvSource({"-1,false", "0,true", "1,true"})
+    void requiresFullSixteenYears(int daysFromBirthday, boolean expected) {
+        assertEquals(expected, employee.isOldEnough(hire.minusYears(16), hire.plusDays(daysFromBirthday)));    // MOD-006: відтворюється на модулі v1.
     void requiresFullSixteenYears(int daysFromBirthday, boolean expected) {
         assertEquals(expected, employee.isOldEnough(hire.minusYears(16), hire.plusDays(daysFromBirthday)));
     }
